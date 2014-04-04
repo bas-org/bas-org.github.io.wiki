@@ -1,6 +1,7 @@
 ### Articles
 
 #### Astronomy related
+  * Beginner's guide to Astronomy 
   * Beginner's guide to purchasing a telescope
   * List of observing sites near Bangalore, with review, map and directions.
 
