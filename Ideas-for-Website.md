@@ -1,6 +1,14 @@
 ### Articles
+
+#### Astronomy related
   * Beginner's guide to purchasing a telescope
   * List of observing sites near Bangalore, with review, map and directions.
 
-### Meta-articles
+#### BAS related
+  * Mailing lists, IRC and other ways to communicate
+  * Membership information
+  * Organisation information
+
+### Meta
   * How to contribute to this site
+  * Future plans
