@@ -30,6 +30,7 @@
 ### Meta
   * How to contribute to this site
   * Future plans (payment gateway, etc)
+
 ### Wishlist
   * Event Registration Management (Forms, databases etc)
   * Membership Management (Automation of Membership Renewal mails etc)
