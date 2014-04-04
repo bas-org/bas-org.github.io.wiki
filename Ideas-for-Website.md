@@ -12,7 +12,8 @@
   * Planned events
   * Past events
   * Membership information
-  * Organisation information
+  * About BAS
+  * BAS Council
 
 #### Astronomy Archives
   * News Archives
@@ -21,6 +22,11 @@
 #### Social Archives
   * Photos and Articles of Events that happened 
 
+#### Files 
+  * PPT's made freely available by members
+  * Observation log book
+  * Akarsh's books on DSO's
+ 
 ### Meta
   * How to contribute to this site
   * Future plans (payment gateway, etc)
