@@ -6,9 +6,11 @@
 
 #### BAS related
   * Mailing lists, IRC and other ways to communicate
+  * Planned events
+  * Past events
   * Membership information
   * Organisation information
 
 ### Meta
   * How to contribute to this site
-  * Future plans
+  * Future plans (payment gateway, etc)
