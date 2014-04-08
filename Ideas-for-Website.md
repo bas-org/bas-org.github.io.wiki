@@ -28,7 +28,7 @@
   * Akarsh's books on DSO's
  
 ### Meta
-  * How to contribute to this site
+  * How to contribute to this site ([more discussion](https://github.com/bas-org/bas-org.github.io/issues/5))
   * Future plans (payment gateway, etc)
 
 ### Wishlist
