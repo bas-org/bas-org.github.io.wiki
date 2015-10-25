@@ -1,0 +1,261 @@
+## Stargazing with Binoculars
+Karthik Subramanian, karthik301176+bas@gmail.com
+
+            *[Draft pending review]*
+
+Binoculars are a relatively inexpensive and often overlooked piece of equipment
+that can be used to explore the night sky. This article tries to provide a quick
+overview of binoculars for beginning stargazers. Note that this is not a
+comprehensive review, and many details have been left out for the sake of
+brevity and accessibility.  No originality of content is claimed, except perhaps
+for the presentation.
+
+### Why Binoculars
+Why use Binoculars for stargazing? There are a few good reasons. 
+
+Owing to their their wide field of view, it is much easier to locate objects
+through binoculars than in a telescope. This makes it easier for a beginner to
+learn their way around the night sky, which is a useful skill for any observer.
+
+Two eyes are better than one, as the adage goes. This is true of binoculars as
+well. The presence of two light paths as opposed to one results in a brighter
+image. This is partly due to how the brain processes images that are being
+looked at by both eyes. The author is not knowledgeable enough to say anything
+more about the biological processes at work; but can instead recommend the
+following simple experiment: look at your favourite object in the sky through
+a pair of binoculars, with both eyes open. Next, look at the same object with
+one eye shut. Look at the object through both eyes again (this time, you might
+have to wait for a few seconds for your eyes to reach focus.). The difference
+between the single-eye image and the two-eye image should speak for itself.
+
+Lastly, if you're a beginner, binoculars are a relatively inexpensive way to get
+started in the hobby. They are also multipurpose, and can be used in pursuits
+other than stargazing. Should you ever decide that stargazing is not for you,
+you can still use your binoculars otherwise, and they will not be a dead
+investment. The author does recommend that you not point them at your
+neighbour's windows, however.
+
+### What can you see with Binoculars?
+A lot; but here's a small list (courtesy Akarsh Simha):
+
+1. The Pleiades (M 45)
+2. The Hyades (Collinder 50)
+3. The Orion Nebula (M 42)
+4. The Beehive Cluster (M 44)
+5. Ptolemy's Cluster (M 7)
+6. The Butterfly Cluster (M 6)
+7. The Double Cluster (NGC 869, NGC 864)
+8. The Andromeda Galaxy (M 32)
+9. The Little Beehive Cluster (M 41)
+10. The Swan Nebula (M 17)
+11. The Sagittarius Star Cloud (M 24)
+12. The Lagoon (M 8) and Trifid (M 8) Nebulae
+13. Open Cluster in Puppis (M 47)
+14. Open Cluster in Perseus (M 34)
+15. The Northern Jewel Box (NGC 6231); also the False Comet
+16. Open Cluster in Cygnus (M 39)
+17. Open Cluster in Andromeda (NGC 752)
+18. Open Cluster in Puppis (M 93)
+19. The Wild Duck Cluster (M 11)
+20. Globular Cluster in Sagittarius (M 22)
+21. Delta-1 and Delta-2 Lyrae
+22. Omega Centauri (NGC 5139)
+23. The Coathanger (Collinder 399)
+24. Open Cluster in Gemini (M 35)
+25. Open Cluster in Casseiopeia (M 103)
+
+Most of these objects should be visible from Bangalore rooftops, as long as your
+skies in that direction don't look orange. This, of course, depends upon your
+location in the city.
+
+### Binocular Specifications
+Binoculars are primarily specified in terms of their **Magnification** and
+**Aperture**. A pair of 10x50 binoculars refers to binoculars with **10x
+Magnification** and **50mm of aperture**. Typically, more aperture gathers more
+light - but be aware that with increasing aperture, the weight of the binoculars
+also goes up (not to mention the expense).
+
+Another important parameter is the **Exit Pupil**. This is the diameter of the
+tunnel of light that exits the binocular eyepiece. The exit pupil diameter can
+be calculated by dividing the aperture by the magnification.
+
+The **Eye Relief** is the maximum distance from the eyepiece that you can
+position your eyes, and still view the entire field. This is of particular
+importance to observers who wear glasses.
+
+Most (if not all) binoculars use prisms internally to provide the correct focal
+length within the small frame of the binoculars. The kind of glass used for the
+prisms is usually either **BAK-4** (Barium Crown Glass) or **BK-7** (Borosilicate
+Glass). BK-7 is considered inferior to BAK-4, but for most practical purposes,
+*this should not matter*. If you hold your binoculars up to the light, and look
+at the eyepieces from a foot or so away, the shape you see can tell you what
+kind of glass has been used for the prisms. BAK-4 prisms show a nice circular
+shape in the eyepiece. BK-7 prisms show a diamond shape in the eyepiece. 
+
+Mention must also be made of **ED** glass - this is Extra-low Dispersion glass,
+with virtually no chromatic aberration. It's very good to have in a pair of
+binoculars, and also comes at a price.
+
+In order to avoid stray reflections and scattering of light within the light
+path, binocular glass surfaces are usually protected by anti-reflective
+coatings. You might come across the terms **Multi-Coated** and **Fully
+Multi-Coated** in this context. Multi-coated binoculars usually have their
+objectives and oculars coated. The Fully Multi-Coated kind have anti-reflective
+coatings on *all* glass-to-air surfaces. FMC binoculars are preferable to the
+other kind, but are also more expensive. *Avoid binoculars with "Ruby"
+coatings*.
+
+Binoculars come in two broad constructions - **Porro-Prism** and **Roof-Prism**.
+Porro-Prism binoculars are the most common kind. Roof-Prism constructions are
+supposed to have lower light losses. Between the two, Porro-Prism binoculars
+are definitely more cost-effective.
+
+*Stay away from zoom binoculars*.
+
+### Using Binoculars
+When you look through a pair of binoculars, you should see one image, preferably
+crisp. You should also not feel any strain in your eyes whatsoever. In order to
+achieve this, it is good to try out the binoculars in daylight against a distant
+target, preferably something like a telephone pole or power line, that has both
+vertical and horizontal lines.
+
+#### Adjusting the IPD
+If you look through the binoculars and see two disjoint images, or if you can
+only see one eyepiece, you need to adjust the **Inter-Pupillary Distance**.
+Simply put, the distance between the eyepieces needs to match the distance
+between your eyes. 
+
+Binoculars usually have a central "hinge" about which you can "push" or "pull"
+the two optical tubes. Doing this will reduce or increase the distance between
+them. The idea is to adjust this distance (the binoculars' IPD) until it matches
+your IPD.
+
+How will you know if you've adjusted it properly? It'll feel a lot more
+comfortable than when not. Ideally, you should also see a single image instead
+of two disjoint images.
+
+#### Dioptre Adjustments
+One of the downsides of wearing glasses is that it is impossible to look through
+most binoculars and see the full field while wearing your glasses. Some
+binoculars provide sufficient eye relief for eyeglass wearers, but most do not.
+
+If this is the case, then the only option is to divest yourself of your glasses,
+and adjust the binoculars for your eyesight. Most binoculars have an adjustable
+right ocular for this purpose.
+
+The procedure (best done at night) is as follows:
+
+1. Look through the binoculars with only your left eye open. Preferably cover
+   your right eye with a patch. If this is not possible, just hold the right
+   eye shut. This is not ideal, but will suffice. Then, adjust the focus until
+   you get a crisp image and pinpoint stars.
+
+2. Patch/shut your left eye, and look through the binoculars with your right eye
+   open. Twist the right eyepiece and achieve pinpoint stars. Do not turn the
+   eyepiece through a large angle, make small adjustments.
+
+3. Look through the binoculars with both eyes. If need be, adjust the focus.
+   Do make a note of the position of the right eyepiece.
+
+#### Collimation
+If you've adjusted the IPD correctly, and have made the dioptre adjustments, but
+still feel some kind of eye strain, or see a "cross-eyed" image, then perform
+the following test.
+
+Look at a target that has both vertical and horizontal lines. Check that the
+horizontal lines are at the same level in *both the eyepieces*. In other words,
+you should only see *one horizontal line*. If you see a broken horizontal line,
+then your binoculars are out of collimation, and are best returned to the
+manufacturer. If you're feeling adventurous and don't mind voiding your
+binoculars' warranty, read [1] and [2] and proceed further.
+
+What is Collimation? In the case of binoculars, it refers to the alignment of
+the optical axes of the two optical tubes.
+
+#### Holding Binoculars
+The "intuitive" way of holding binoculars is usually not the right way, in the
+sense that it becomes hard to hold them steady for more than a few seconds.
+
+Holding the binoculars by placing your hands as close to the objectives as
+possible (without your fingers hanging over them) will provide more stability.
+
+The author's personal favourite is the "A-Brace" hold, described under a
+different name in [3] below.
+
+#### Mounting Binoculars
+Hand-Holding binoculars for more than a few seconds can be cumbersome. It is not
+much fun to look at stars dancing to form elliptical shapes. The solution lies
+in mounting the binoculars, so as to hold them steady.
+
+Using a regular camera tripod to hold binoculars is not a good idea; this will
+result in much straing on the observer's neck. A better solution is to instead
+use a *monopod*, preferably with a trigger-grip ball head.
+
+One of the best binocular-mounting solutions is a **Parallelogram Mount**. This
+is probably the best way to mount heavier binoculars. One of the nice things
+about a parallelogram mount is that it can be hacked out of some plywood by
+someone with very little carpentry experience.
+
+Reference [4] deals with binocular mounts in some detail.
+
+### What to buy, and how
+Firstly, fix your budget. As on this date (circa Oct 25, 2015 in Bangalore), the
+binocular budget buckets are roughly Rs. 5K, 11K, 15K, and unlimited.
+
+Secondly, decide how big you want your binoculars to be. The best binoculars for
+hand-holding are probably 8x40s. The biggest binoculars that you can hand-hold
+for short periods of time are 10x50s. Bigger binoculars, like 20x80s, give you
+better views (though some would disagree), but are also much heavier, and
+ideally need mounting.
+
+Please note: the recomendations that follow are entirely personal opinions of
+the author, and may please be taken with a pinch of salt. They are not the
+gospel truth. If you find a better deal, and judge it to be a good buy, please
+go for it.
+
+Around Rs. 5K: Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
+Around Rs. 11K: Pentax 10x50 PCF WP-II
+Around Rs. 15K: Vanguard 10x40 Spirit ED
+
+If youre budget is bigger, and you are undecided, please post on the B-A-S list.
+We're all too happy to help you spend your money :)
+
+As far as possible, buy your binoculars at a place that lets you try them before
+you put down your money. Sadly, the author is unaware of such a place in
+Bangalore as on the date of writing. The next option is to buy them at a place
+with a well-defined return policy, so that you can buy them, unbox and check,
+and return them if necessary.
+
+#### Post-Purchase Checks
+Check the binoculars for collimation. If they are miscollimated, return them.
+
+If the binoculars say they are BAK-4, but they have BK-7 instead, return them.
+It's not that BK-7 is bad - but you didn't get what you paid for.
+
+If you look at bright objects (like Jupiter or Venus) and see a purple hue
+around them, don't worry. This is perfectly normal - unless you plonked down a
+lot of cash for a pair of ED binoculars. If that is the case, return them.
+
+Look down the objectives (preferably with some lighting below), and check for
+dust inside the binoculars. If there is dust inside, or you see anything cloudy,
+return them.
+
+#### Keeping them clean
+**DO NOT** breathe on the objectives, or spit on them. A small amount of dust on
+the objectives is OK, and will not hurt.
+
+If you go birding with your binoculars, and you get pollen or tree-dust on the
+objectives, blow them away with a small air blower. A mechanical foot-pump (of
+the kind used to inflate bicycle or car tyres) works well for this purpose, as
+long as the nozzle is clean and free of dust and grease.
+
+To get fingerprints off the objectives, rinse them gently (**face-downwards**)
+with distilled water, and let them dry. Be careful to not let the water get
+into the binoculars - this is why they are recommended to be rinsed with
+distilled water face-downwards.
+
+### References
+[1] [Collimation Guide for Oberwerk Binoculars](http://www.oberwerk.com/support/collimate.htm)
+[2] ["Collimating" Binoculars (CloudyNights)](http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408)
+[3] [How to Hand-Hold a Binocular](http://binocularsky.com/binoc_hold.php)
+[4] [Mounting Binoculars for Astronomy](http://www.binocularsky.com/binoc_mount.php)
