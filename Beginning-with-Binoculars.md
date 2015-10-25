@@ -169,9 +169,6 @@ then your binoculars are out of collimation, and are best returned to the
 manufacturer. If you're feeling adventurous and don't mind voiding your
 binoculars' warranty, read [1] and [2] and proceed further.
 
-What is Collimation? In the case of binoculars, it refers to the alignment of
-the optical axes of the two optical tubes.
-
 #### Holding Binoculars
 The "intuitive" way of holding binoculars is usually not the right way, in the
 sense that it becomes hard to hold them steady for more than a few seconds.
