@@ -185,7 +185,7 @@ much fun to look at stars dancing to form elliptical shapes. The solution lies
 in mounting the binoculars, so as to hold them steady.
 
 Using a regular camera tripod to hold binoculars is not a good idea; this will
-result in much straing on the observer's neck. A better solution is to instead
+result in much strain on the observer's neck. A better solution is to instead
 use a *monopod*, preferably with a trigger-grip ball head.
 
 One of the best binocular-mounting solutions is a **Parallelogram Mount**. This
@@ -194,6 +194,10 @@ about a parallelogram mount is that it can be hacked out of some plywood by
 someone with very little carpentry experience.
 
 Reference [4] deals with binocular mounts in some detail.
+
+Looking up can be a pain in the neck, no matter the mount. To prevent strain on
+the back and neck, a (preferably reclining) chair is highly recommended. A chair
+and a monopod make for good binocular observing companions.
 
 ### What to buy, and how
 Firstly, fix your budget. As on this date (circa Oct 25, 2015 in Bangalore), the
