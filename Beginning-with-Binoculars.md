@@ -213,11 +213,11 @@ the author, and may please be taken with a pinch of salt. They are not the
 gospel truth. If you find a better deal, and judge it to be a good buy, please
 go for it.
 
- Around Rs. 5K: Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
- Around Rs. 11K: Pentax 10x50 PCF WP-II
- Around Rs. 15K: Vanguard 10x40 Spirit ED
+* Around Rs. 5K: Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
+* Around Rs. 11K: Pentax 10x50 PCF WP-II
+* Around Rs. 15K: Vanguard 10x40 Spirit ED
 
-If youre budget is bigger, and you are undecided, please post on the B-A-S list.
+If your budget is bigger, and you are undecided, please post on the B-A-S list.
 We're all too happy to help you spend your money :)
 
 As far as possible, buy your binoculars at a place that lets you try them before
