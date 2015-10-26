@@ -119,6 +119,12 @@ like the Nikon XL series. They are however, very expensive, and not easily
 available. Cheap zoom binoculars are bad. Stay away from them.
 
 ### Using Binoculars
+Most "beginner's" binoculars come with centre-focus. In other words, both the
+optical tubes are focussed by a single knob which lies between them. If not
+centre-focus, the optical tubes can be focussed individually (Individual Focus).
+We will not worry about Individual Focus further in this article, since most
+beginner's binoculars are centre-focussed.
+
 When you look through a pair of binoculars, you should see one image, preferably
 crisp. You should also not feel any strain in your eyes whatsoever. In order to
 achieve this, it is good to try out the binoculars in daylight against a distant
