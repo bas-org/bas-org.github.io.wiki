@@ -105,14 +105,18 @@ objectives and oculars coated. The Fully Multi-Coated kind have anti-reflective
 coatings on *all* glass-to-air surfaces. FMC binoculars are preferable to the
 other kind, but are also more expensive. 
 
-*Avoid binoculars with Ruby (or similar visibly red) coatings*.
+**Avoid binoculars with Ruby (or similar visibly red) coatings**. These coatings
+work by filtering out the red parts of the spectrum, rendering them pretty much
+useless for astronomical use.
 
 Binoculars come in two broad constructions - **Porro-Prism** and **Roof-Prism**.
 Porro-Prism binoculars are the most common kind. Roof-Prism constructions are
 supposed to have lower light losses. Between the two, Porro-Prism binoculars
 are definitely more cost-effective.
 
-*Stay away from zoom binoculars*.
+**Stay away from zoom binoculars**. Good zoom binoculars probably do exist -
+like the Nikon XL series. They are however, very expensive, and not easily
+available. Cheap zoom binoculars are bad. Stay away from them.
 
 ### Using Binoculars
 When you look through a pair of binoculars, you should see one image, preferably
@@ -162,7 +166,7 @@ The procedure (best done at night) is as follows:
 #### Collimation
 If you've adjusted the IPD correctly, and have made the dioptre adjustments, but
 still feel some kind of eye strain, or see a "cross-eyed" image, then perform
-the following test.
+the following test, in daylight.
 
 Look at a target that has both vertical and horizontal lines. Check that the
 horizontal lines are at the same level in *both the eyepieces*. In other words,
@@ -209,7 +213,7 @@ Secondly, decide how big you want your binoculars to be. The best binoculars for
 hand-holding are probably 8x40s. The biggest binoculars that you can hand-hold
 for short periods of time are 10x50s. Bigger binoculars, like 20x80s, give you
 better views (though some would disagree), but are also much heavier, and
-ideally need mounting.
+ideally need mounting. Most amateurs tend to start out with 10x50s.
 
 Thirdly, please avoid ruby coatings and zoom binoculars.
 
@@ -218,12 +222,13 @@ the author, and may please be taken with a pinch of salt. They are not the
 gospel truth. If you find a better deal, and judge it to be a good buy, please
 go for it.
 
-* Around Rs. 5K: Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
+* Around Rs. 5K:  Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
 * Around Rs. 11K: Pentax 10x50 PCF WP-II
-* Around Rs. 15K: Vanguard 10x40 Spirit ED, Celestron SkyMaster 15x70
+* Around Rs. 15K: Celestron SkyMaster 15x70, 
 
 The Olympus 8x40 is the easiest to hold, and can double as a good pair of
 birding binoculars. Ditto the Olympus 10x50, except that it's a little heavier.
+
 The Pentax is probably the best 10x50 for its price.
 
 A word of warning about the 15x70s - please don't buy them unless you can return
@@ -231,6 +236,11 @@ them easily. Many people have complained that the binoculars were miscollimated
 out of the box. It earns mention here because the views through a
 well-collimated pair are truly amazing, and it's the most affordable 70mm
 binocular here.
+
+There are definitely other models available at around the same price points,
+which are not mentioned here. (Like the Nikon AE series).  It was the author's
+decision to mention only models which he has personally looked through. It's not
+that the others are bad, just that yours truly has no experience with them.
 
 If your budget is bigger, and you are undecided, please post on the B-A-S list.
 We're all too happy to help you spend your money :) Also, all of these
