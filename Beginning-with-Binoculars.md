@@ -1,5 +1,5 @@
 ## Stargazing with Binoculars
-Karthik Subramanian, karthik301176+bas@gmail.com
+Karthik Subramanian, karthik301176+bas !At! gmail !DOT! com
 
             *[Draft pending review]*
 
