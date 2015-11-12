@@ -1,14 +1,13 @@
 ## Stargazing with Binoculars
-Karthik Subramanian, karthik301176+bas !At! gmail !DOT! com
-
-            *[Draft pending review]*
+Karthik Subramanian, karthik !remove spaces! 301176 !+! bas !AT! gmail !DOT! com
 
 Binoculars are a relatively inexpensive and often overlooked piece of equipment
 that can be used to explore the night sky. This article tries to provide a quick
 overview of binoculars for beginning stargazers. Note that this is not a
 comprehensive review, and many details have been left out for the sake of
-brevity and accessibility.  No originality of content is claimed, except perhaps
-for the presentation.
+brevity and accessibility. 
+
+No originality of content is claimed, except perhaps for the presentation.
 
 ### Why Binoculars
 Why use binoculars for stargazing? There are a few good reasons. 
@@ -189,7 +188,7 @@ Holding the binoculars by placing your hands as close to the objectives as
 possible (without your fingers hanging over them) will provide more stability.
 
 The author's personal favourite is the "A-Brace" hold, described under a
-different name in [3] below.
+different name in [3].
 
 #### Mounting Binoculars
 Hand-Holding binoculars for more than a few seconds can be cumbersome. It is not
@@ -211,9 +210,51 @@ Looking up through binoculars can be a pain in the neck, no matter the mount. To
 prevent strain on the back and neck, a (preferably reclining) chair is highly
 recommended. A chair and a monopod make for good binocular observing companions.
 
+#### Image-Stabilized Binoculars
+If you're set on binoculars, but prefer hand-holding over mounting them, 
+but do not want shaky images - despair not, there *is* a solution for you!
+It's called Image-Stabilized Binoculars.
+
+The author has no experience with Image-Stabilized binoculars, so what follows
+is gleaned from other sources - take it with a pinch of salt. This disclaimer
+will hold true until someone who's experienced rewrites this section, which
+should happen sometime soon.
+
+The idea is to internally move the binocular prisms to compensate for the motion
+of the holder's arms. The mechanism to do so might be electro-mechanical, or
+completely mechanical (see [5] and [8] for more details). Happy owners of Image
+Stabilized binoculars report that they are life-alteringly good. A small
+minority of users who are sensitive to motion-sickness, or suffer from
+borderline vertigo, claim that they are unable to use Image-Stabilized
+binoculars comfortably. As always, try it before you buy it.
+
+There seem to be a few major vendors selling Image-Stabilized binoculars - among
+them, Canon, Fujinon, Zeiss, and Nikon. The Zeiss binoculars are mechanically
+stabilized, and don't need power. The rest of them are battery powered.
+
+Image-Stabilized binoculars are expensive.
+
+#### Big(ger) Binoculars
+Binocular owners are not immune to aperture fever. Most are content with 10x50s,
+but some go on to own big(ger) binoculars. The biggest that can be hand-held,
+with *some* effort, (in the author's experience) are 20x80s.
+
+Bigger models, like 25x100s are also available. These need to be mounted, and
+cannot be hand-held. As the size increases, it also becomes difficult to
+synchronize the focusing motion of the two optical tubes. Hence, big binoculars
+are more likely to be Individual-Focus (IF) as opposed to Centre-Focus (CF).  In
+other words, each optical tube has its own focusing mechanism, independent of
+the other - not unlike two telescopes mounted next to each other.
+
+What prevents us from getting hold of two identical telescopes, and making a
+binocular telescope? Nothing. Reference [10] shows several successful BTs made
+from pairs of regular telescopes.
+
 ### What to buy, and how
 Firstly, fix your budget. As on this date (circa Oct 25, 2015 in Bangalore), the
-binocular budget buckets are roughly Rs. 5K, 11K, 15K, and unlimited.
+binocular budget buckets are roughly Rs. 5K, 11K, 15K, 70K+, Motorbike-class, and
+Hatchback-class. There is some amount of overlap between the buckets, especially
+in the last three.
 
 Secondly, decide how big you want your binoculars to be. The best binoculars for
 hand-holding are probably 8x40s. The biggest binoculars that you can hand-hold
@@ -226,11 +267,16 @@ Thirdly, please avoid ruby coatings and zoom binoculars.
 Please note: the recommendations that follow are entirely personal opinions of
 the author, and may please be taken with a pinch of salt. They are not the
 gospel truth. If you find a better deal, and judge it to be a good buy, please
-go for it.
+go for it. 
 
-* Around Rs. 5K:  Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
-* Around Rs. 11K: Pentax 10x50 PCF WP-II
-* Around Rs. 15K: Celestron SkyMaster 15x70, 
+**The pricing information below is merely representative, and is not accurate**.
+
+* Around Rs. 5K:    Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
+* Around Rs. 11K:   Pentax 10x50 PCF WP-II
+* Around Rs. 15K:   Celestron SkyMaster 15x70, 20x80
+* Rs. 70K upwards:  Binocular Telescopes - Oberwerk BT-70 upwards
+* Motorbike:        Canon/Fujinon/Nikon IS binoculars
+* Hatchback:        Zeiss 20x60 T* S Image-Stabilized Binoculars
 
 The Olympus 8x40 is the easiest to hold, and can double as a good pair of
 birding binoculars. Ditto the Olympus 10x50, except that it's a little heavier.
@@ -247,11 +293,13 @@ There are definitely other models available at around the same price points,
 which are not mentioned here. (Like the Nikon AE series).  It was the author's
 decision to mention only models which he has personally looked through. It's not
 that the others are bad, just that yours truly has no experience with them.
+The situation is similar with the bigger and IS binoculars.
 
-If your budget is bigger, and you are undecided, please post on the B-A-S list.
-We're all too happy to help you spend your money :) Also, all of these
-binoculars are available locally. If you're willing to import, or have a friend
-visiting from elsewhere, then your available choices increase dramatically.
+If your budget is bigger, *or* you are undecided, please post on the B-A-S list.
+We're all too happy to help you spend your money :) All of these binoculars are
+available locally, except perhaps for the last 3 buckets. If you're willing to
+import, or have a friend visiting from elsewhere, then your list of available
+choices increases dramatically.
 
 As far as possible, buy your binoculars at a place that lets you try them before
 you put down your money. Sadly, the author is unaware of such a place in
@@ -278,17 +326,22 @@ return them.
 the objectives is OK, and will not hurt.
 
 If you go birding with your binoculars, and you get pollen or tree-dust on the
-objectives, blow them away with a small air blower. A mechanical foot-pump (of
+objectives, blow it away with a small air blower. A mechanical foot-pump (of
 the kind used to inflate bicycle or car tyres) works well for this purpose, as
-long as the nozzle is clean and free of dust and grease.
+long as the nozzle is clean, and free of dust and grease.
 
 To get fingerprints off the objectives, rinse them gently (**face-downwards**)
 with distilled water, and let them dry. Be careful to not let the water get into
 the binoculars - this is why they are recommended to be rinsed face-downwards.
 
 ### References
-1. [Collimation Guide for Oberwerk Binoculars](http://www.oberwerk.com/support/collimate.htm)
-2. ["Collimating" Binoculars (CloudyNights)](http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408)
-3. [How to Hand-Hold a Binocular](http://binocularsky.com/binoc_hold.php)
-4. [Mounting Binoculars for Astronomy](http://www.binocularsky.com/binoc_mount.php)
-
+1.  [Collimation Guide for Oberwerk Binoculars](http://www.oberwerk.com/support/collimate.htm)
+2.  ["Collimating" Binoculars (CloudyNights)](http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408)
+3.  [How to Hand-Hold a Binocular](http://binocularsky.com/binoc_hold.php)
+4.  [Mounting Binoculars for Astronomy](http://www.binocularsky.com/binoc_mount.php)
+5.  [Philip Harrington, Star Ware, 4th Ed.](http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories-ebook/dp/B00DNKY17W/ref=sr_1_1?ie=UTF8&qid=1447297093&sr=8-1&keywords=star+ware)
+6.  [Gary Seronik, Review: Canon Image-Stabilized Binoculars](http://www.garyseronik.com/?q=node/25)
+7.  [Gary Seronik, Review: Fujinon Techno-Stabi Binoculars](http://www.garyseronik.com/?q=node/172)
+8.  [Zeiss 20x60 T\* S Image Stabilization Binoculars](http://www.zeiss.com/sports-optics/en_de/hunting/binoculars/specialist-binoculars/20x60-binoculars.html#inpagetabs-1%23Position-3)
+9.  [Oberwerk: Binoculars sized from 100mm - 150mm ](http://www.bigbinoculars.com/100mm-150mm.htm)
+10. [Binocular Telescopes](http://www.binoscopes.de/)
