@@ -331,7 +331,9 @@ return them.
 
 #### Keeping them clean
 **DO NOT** breathe on the objectives, or spit on them. A small amount of dust on
-the objectives is OK, and will not hurt.
+the objectives is OK, and will not hurt. Keep human fingers (yours and others')
+away from glass surfaces. **DO NOT** rub them with your shirt, undervest, or
+handkerchief.
 
 If you go birding with your binoculars, and you get pollen or tree-dust on the
 objectives, blow it away with a small air blower. A mechanical foot-pump (of
@@ -339,8 +341,9 @@ the kind used to inflate bicycle or car tyres) works well for this purpose, as
 long as the nozzle is clean, and free of dust and grease.
 
 To get fingerprints off the objectives, rinse them gently (**face-downwards**)
-with distilled water, and let them dry. Be careful to not let the water get into
-the binoculars - this is why they are recommended to be rinsed face-downwards.
+with a squirt-bottle of distilled water, and let them dry. Be careful to not let
+the water get into the binoculars - this is why they are recommended to be
+rinsed face-downwards.
 
 ### References
 1.  [Collimation Guide for Oberwerk Binoculars](http://www.oberwerk.com/support/collimate.htm)
