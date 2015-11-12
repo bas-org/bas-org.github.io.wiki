@@ -222,17 +222,18 @@ should happen sometime soon.
 
 The idea is to internally move the binocular prisms to compensate for the motion
 of the holder's arms. The mechanism to do so might be electro-mechanical, or
-completely mechanical (see [5] and [8] for more details). Happy owners of Image
-Stabilized binoculars report that they are life-alteringly good. A small
-minority of users who are sensitive to motion-sickness, or suffer from
-borderline vertigo, claim that they are unable to use Image-Stabilized
+completely mechanical. 
+
+Happy owners of Image Stabilized binoculars report that they are life-alteringly
+good. A small minority of users who are sensitive to motion-sickness, or suffer
+from borderline vertigo, claim that they are unable to use Image-Stabilized
 binoculars comfortably. As always, try it before you buy it.
 
 There seem to be a few major vendors selling Image-Stabilized binoculars - among
 them, Canon, Fujinon, Zeiss, and Nikon. The Zeiss binoculars are mechanically
 stabilized, and don't need power. The rest of them are battery powered.
 
-Image-Stabilized binoculars are expensive.
+References [5] - [8] cover Image-Stabilized Binoculars.
 
 #### Big(ger) Binoculars
 Binocular owners are not immune to aperture fever. Most are content with 10x50s,
@@ -242,9 +243,12 @@ with *some* effort, (in the author's experience) are 20x80s.
 Bigger models, like 25x100s are also available. These need to be mounted, and
 cannot be hand-held. As the size increases, it also becomes difficult to
 synchronize the focusing motion of the two optical tubes. Hence, big binoculars
-are more likely to be Individual-Focus (IF) as opposed to Centre-Focus (CF).  In
-other words, each optical tube has its own focusing mechanism, independent of
+are more likely to be Individual-Focus (IF) as opposed to Centre-Focus (CF).
+In other words, each optical tube has its own focusing mechanism, independent of
 the other - not unlike two telescopes mounted next to each other.
+
+Reference [9] shows a few (representative) models of Big Binoculars, with
+pricing information.
 
 What prevents us from getting hold of two identical telescopes, and making a
 binocular telescope? Nothing. Reference [10] shows several successful BTs made
@@ -252,9 +256,9 @@ from pairs of regular telescopes.
 
 ### What to buy, and how
 Firstly, fix your budget. As on this date (circa Oct 25, 2015 in Bangalore), the
-binocular budget buckets are roughly Rs. 5K, 11K, 15K, 70K+, Motorbike-class, and
+binocular budget buckets are roughly Rs. 5K, 11K, 15K, Motorbike-class, and
 Hatchback-class. There is some amount of overlap between the buckets, especially
-in the last three.
+in the last two.
 
 Secondly, decide how big you want your binoculars to be. The best binoculars for
 hand-holding are probably 8x40s. The biggest binoculars that you can hand-hold
@@ -274,8 +278,7 @@ go for it.
 * Around Rs. 5K:    Olympus 8x40 DPS-1, Olympus 10x50 DPS-1
 * Around Rs. 11K:   Pentax 10x50 PCF WP-II
 * Around Rs. 15K:   Celestron SkyMaster 15x70, 20x80
-* Rs. 70K upwards:  Binocular Telescopes - Oberwerk BT-70 upwards
-* Motorbike:        Canon/Fujinon/Nikon IS binoculars
+* Motorbike:        Canon/Fujinon/Nikon Image-Stabilized binoculars, Binocular Telescopes
 * Hatchback:        Zeiss 20x60 T* S Image-Stabilized Binoculars
 
 The Olympus 8x40 is the easiest to hold, and can double as a good pair of
