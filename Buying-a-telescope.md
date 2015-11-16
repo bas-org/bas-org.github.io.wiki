@@ -46,6 +46,12 @@ and will continue to use them in other pursuits.
 TODO: insert ref to binocular article here?
 
 ### Telescope? What Kind?
+A telescope collects light, and focusses it into an eyepiece, so as to form an
+image that can be viewed by the human eye. This is done by using a system of
+mirrors, lenses, or both. Typically, the bigger the mirror or lens (in
+diameter), the more light it can collect, and the better the image will be.
+However, bigger sized optics also result in heavier and bulkier telescopes.
+
 There are broadly three kinds of telescopes - reflectors, refractors, and
 hybrids. The last kind should properly be called catadioptric, but we'll stick
 to the simpler alternative name.
@@ -63,17 +69,45 @@ mirrors, however, are easier to make - and are often found on cheaper
 reflectors.
 
 Typically, as long as the telescope is small, and has sufficient focal length,
-then one could get away with a spherical mirror.
+one could get away with a spherical mirror. All other things being equal, a
+parabolic mirror will certainly outshine an uncorrected spherical mirror.
 
 **Hybrids** use a system of both mirrors and lenses. To cut a long story short,
 they use a spherical mirror and correct for the aberration. This doesn't make
 them cheap, however. 
 
+Each of these three kinds has their own advantages and disadvantages.
+
+### The Mount
+- Alt-Az 
+  -> Mention Dobs here
+- Equatorial (GEMs, Fork Mounts, etc.)
+- GoTo
+- Mention Push-To?
+
+### Eyepieces
+- Kellners
+- Plossls
+- What else? Not sure I should mention Naglers in a beginner's guide.
+
+### Finderscopes
+- The ubiquitous (and useless) 6x30
+- Red-Dot finders
+- Telrads
+- RACI finders
+
 ### Buying a Telescope
+- Budget
+- Size, Weight & Portability
+- Use
+- Accessories
 
 ### Vendor References
+TBD: The folks from the list. Probably talk to them before mentioning their names here.
 
 ### Making a Telescope
+TBD: Should this be here? This rightfully deserves a page of its own. Perhaps
+just mention the possibility here?
 
 ### References
-
+1. [Philip Harrington, "Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"](http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638)
