@@ -1,4 +1,4 @@
-## Opinionated Telescope Buying Guide
+## Opinionated Telescope-Buying Guide
 Karthik Subramanian, karthik !remove spaces! 301176 !+! bas !AT! gmail !DOT! com
 
     ** [ Draft pending completion ] **
@@ -18,7 +18,8 @@ photographs you see from the Hubble Space Telescope. In fact, most of it will be
 in very dull gray. At star parties, you might have to strain at the eyepiece to
 figure out what it is that everybody around you is excited about. This isn't
 completely the telescope's fault - the human eye cannot perceive colour when the
-image is as dim as it is in the telescope's eyepiece. Cameras, can however.
+image is as dim as it is in the telescope's eyepiece. Cameras, can however - but
+that's the subject of another article.
 
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
@@ -27,7 +28,7 @@ smaller than a single piece of black pepper.
 **Please try and look through a telescope or two, to appreciate what you're
 getting into before you put down your money. One way of doing this is to attend
 star parties. Another is to just sync up with your friendly neighbourhood BAS
-member, most of us will be happy to show you our telescopes.**
+member, most (if not all) of us will be happy to show you our telescopes.**
 
 ### Binoculars
 If you really want to buy something right away, it is probably good to buy
@@ -83,7 +84,10 @@ Each of these three kinds has their own advantages and disadvantages.
   -> Mention Dobs here
 - Equatorial (GEMs, Fork Mounts, etc.)
 - GoTo
-- Mention Push-To?
+- Mention Push-To
+    + Orion XT?i
+    + SkEye
+    + What else?
 
 ### Eyepieces
 - Kellners
@@ -101,6 +105,11 @@ Each of these three kinds has their own advantages and disadvantages.
 - Size, Weight & Portability
 - Use
 - Accessories
+- Avoid
+    + Buying "Department-Store" telescopes.
+    + Completely trusting reviews that do not explain why (or why not) a
+      telescope is "good". 
+    
 
 ### Vendor References
 TBD: The folks from the list. Probably talk to them before mentioning their names here.
