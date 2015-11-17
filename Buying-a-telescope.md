@@ -33,7 +33,7 @@ For one, what you see at the eyepiece will *not* be anything like the colourful
 photographs you see taken from the Hubble Space Telescope. In fact, most of what
 you see at the eyepiece will be images in varying shades of grey. This isn't
 really the telescope's fault; the human eye cannot perceive colour in very dim
-images. Cameras, can however - but that's the subject of another article.
+images. Cameras can, however - but that's the subject of another article.
 
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
