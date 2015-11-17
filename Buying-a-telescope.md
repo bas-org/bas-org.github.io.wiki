@@ -15,7 +15,7 @@ This guide by itself is probably not enough to help you buy a telescope; but it
 should definitely help you get started. It is necessarily short on many details.
 Like its title implies, it makes many assertions without proof, or even
 evidence. If you find that you have questions, please do ask on the [BAS google group](https://groups.google.com/forum/#!forum/b-a-s).
-In addition, [Ref #1][1] is a good read on this topic.
+In addition, [Star Ware][1] is a good read on this topic.
 
 No originality of content is claimed, except perhaps for the presentation.
 
@@ -55,7 +55,7 @@ binoculars. Why binoculars?
   not for you, chances are that you will still not regret your binocular
   purchase, and will continue to use them in other pursuits. 
 
-If this has piqued your interest, you might want to look at [Ref #2][2] for
+If this has piqued your interest, you might want to look at [this page][2] for
 further details.
 
 ### Telescopes
@@ -119,8 +119,8 @@ important.
 
 #### Comparison
 *Achromatic Refractors* are (relatively) inexpensive. They also suffer from
-chromatic aberration. At least one BAS member has put a 70mm achromat to
-excellent use, and recommends it as a first scope [Ref #7][7].
+chromatic aberration. At least one BAS member [has put a 70mm achromat to
+excellent use][7], and recommends it as a first scope.
 
 *Apochromatic Refractors* are expensive. They are definitely not for beginners.
 If you still want to buy one, jump to the [Vendor Reference][#vendor-reference]
@@ -203,7 +203,7 @@ TBD: The folks from the list. Probably talk to them before mentioning their name
 TBD: Should this be here? This rightfully deserves a page of its own. Perhaps
 just mention the possibility here?
 
-### References
+
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
 [3]: https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
