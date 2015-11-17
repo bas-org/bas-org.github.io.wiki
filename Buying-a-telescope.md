@@ -1,7 +1,14 @@
-## Opinionated Telescope-Buying Guide
+## Opinionated Guide to Buying Telescopes
 Karthik Subramanian, karthik !remove spaces! 301176 !+! bas !AT! gmail !DOT! com
 
     ** [ Draft pending completion ] **
+
+The objective of this guide is to provide the first-time telescope buyer with
+the *minimum information needed to ask the right questions* before investing in
+a telescope. This guide is necessarily not comprehensive, and lacks details
+deemed not relevant to this objective.
+
+No originality of content is claimed, except perhaps for the presentation.
 
 ### Don't Buy A Telescope ...
 ... not just yet, anyway.
@@ -23,7 +30,7 @@ that's the subject of another article.
 
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
-smaller than a single piece of black pepper.
+smaller than a single whole piece of black pepper.
 
 **Please try and look through a telescope or two, to appreciate what you're
 getting into before you put down your money. One way of doing this is to attend
@@ -46,13 +53,14 @@ and will continue to use them in other pursuits.
 
 TODO: insert ref to binocular article here?
 
-### Telescope? What Kind?
+### Telescopes
 A telescope collects light, and focusses it into an eyepiece, so as to form an
 image that can be viewed by the human eye. This is done by using a system of
 mirrors, lenses, or both. Typically, the bigger the mirror or lens (in
 diameter), the more light it can collect, and the better the image will be.
 However, bigger sized optics also result in heavier and bulkier telescopes.
 
+#### Kinds of Telescopes 
 There are broadly three kinds of telescopes - reflectors, refractors, and
 hybrids. The last kind should properly be called catadioptric, but we'll stick
 to the simpler alternative name.
@@ -63,42 +71,56 @@ possible to make refractors that do not have chromatic aberration, but this
 pushes up their cost.
 
 **Reflectors** use two mirrors to focus light onto the eyepiece. The bigger
-mirror, called the *primary* can either be parabolic or spherical. Parabolic
-mirrors are usually preferred over spherical mirrors, owing to their not
-suffering from certain aberrations (distortions, if you will). Spherical
+mirror, called the *primary* can either be parabolic or spherical in shape.
+Parabolic mirrors are usually preferred over spherical mirrors, owing to their
+not suffering from certain aberrations (distortions, if you will). Spherical
 mirrors, however, are easier to make - and are often found on cheaper
 reflectors.
-
-Typically, as long as the telescope is small, and has sufficient focal length,
-one could get away with a spherical mirror. All other things being equal, a
-parabolic mirror will certainly outshine an uncorrected spherical mirror.
 
 **Hybrids** use a system of both mirrors and lenses. To cut a long story short,
 they use a spherical mirror and correct for the aberration. This doesn't make
 them cheap, however. 
 
+#### Telescope specifications.
+ - Typically, as long as the telescope is small, and has sufficient focal length,
+one could get away with a spherical mirror. All other things being equal, a
+parabolic mirror will certainly outshine an uncorrected spherical mirror.
+
+#### Magnification, and how it is misinterpreted.
+
 Each of these three kinds has their own advantages and disadvantages.
 
-### The Mount
+### Essential Accessories 
+#### The Mount
 - Alt-Az 
   -> Mention Dobs here
 - Equatorial (GEMs, Fork Mounts, etc.)
 - GoTo
-- Mention Push-To
+- Push-To
     + Orion XT?i
     + SkEye
     + What else?
 
-### Eyepieces
+#### Eyepieces
 - Kellners
 - Plossls
 - What else? Not sure I should mention Naglers in a beginner's guide.
 
-### Finderscopes
+#### Finderscopes
 - The ubiquitous (and useless) 6x30
 - Red-Dot finders
 - Telrads
 - RACI finders
+
+### Optional Accessories
+#### Dew Heater
+#### Polar Alignment Scope
+#### Collimation Tools
+#### Cleaning Tools
+#### "Advanced" Accessories
+    + Filters
+    + Camera Adapters
+    + What else?
 
 ### Buying a Telescope
 - Budget
