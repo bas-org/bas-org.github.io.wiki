@@ -143,7 +143,7 @@ They are also more expensive than Reflectors.
 ### Essential Accessories 
 #### The Mount
 - Alt-Az 
-  -> Mention Dobs here
+  + Mention Dobs here
 - Equatorial (GEMs, Fork Mounts, etc.)
 - Comparison
 - GoTo
@@ -164,17 +164,18 @@ They are also more expensive than Reflectors.
 - RACI finders
 
 ### Optional Accessories
-#### Barlows 
-#### Dew Heaters
-#### Polar Alignment Scopes
-#### Collimation Tools
-#### Cleaning Tools
-#### Observing Chairs
-#### Solar Filters
+- Barlows 
+- Dew Heaters
+- Polar Alignment Scopes
+- Collimation Tools
+- Cleaning Tools
+- Observing Chairs
+- Solar Filters
+
 #### "Advanced" Accessories
-+ Eyepiece Filters
-+ Camera Adapters
-+ What else?
+- Eyepiece Filters
+- Camera Adapters
+- What else?
 
 ### Buying a Telescope
 #### To Ponder Before Buying
