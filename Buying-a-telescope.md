@@ -8,6 +8,12 @@ the *minimum information needed to ask the right questions* before investing in
 a telescope. This guide is necessarily not comprehensive, and lacks details
 deemed not relevant to this objective.
 
+This guide alone is probably not enough to help you buy a telescope; but it
+should definitely help you get started.
+
+If you've already made up your mind that you want to buy a telescope, then jump
+straight to the "Buying a Telescope" section. If not, read on.
+
 No originality of content is claimed, except perhaps for the presentation.
 
 ### Don't Buy A Telescope ...
@@ -51,14 +57,12 @@ experienced amateurs usually have a pair of binoculars, and with good reason.
 not for you, chances are that you will still not regret your binocular purchase,
 and will continue to use them in other pursuits. 
 
-TODO: insert ref to binocular article here?
+If this has piqued your interest, you might want to read [this article](https://github.com/bas-org/bas-org.github.io/wiki/Beginning-with-Binoculars).
 
 ### Telescopes
-A telescope collects light, and focusses it into an eyepiece, so as to form an
-image that can be viewed by the human eye. This is done by using a system of
-mirrors, lenses, or both. Typically, the bigger the mirror or lens (in
-diameter), the more light it can collect, and the better the image will be.
-However, bigger sized optics also result in heavier and bulkier telescopes.
+A telescope collects light from a distant source, and focusses it into an
+eyepiece, so as to form an image that can be viewed by the human eye. This is
+done by using a system of mirrors, lenses, or both. 
 
 #### Kinds of Telescopes 
 There are broadly three kinds of telescopes - reflectors, refractors, and
@@ -72,22 +76,28 @@ pushes up their cost.
 
 **Reflectors** use two mirrors to focus light onto the eyepiece. The bigger
 mirror, called the *primary* can either be parabolic or spherical in shape.
-Parabolic mirrors are usually preferred over spherical mirrors, owing to their
+
+**Hybrids** use a system of both mirrors and lenses. To cut a long story short,
+they use a spherical mirror and correct for the aberration. In the process, they
+also cut down the physical size of the telescope by a lot.
+
+#### Telescope Specifications
+- Aperture
+- Focal Length
+- Resolving Power
+
+#### A Few Miscellaneous Notes on Telescopes
+- Parabolic mirrors are usually preferred over spherical mirrors, owing to their
 not suffering from certain aberrations (distortions, if you will). Spherical
 mirrors, however, are easier to make - and are often found on cheaper
 reflectors.
-
-**Hybrids** use a system of both mirrors and lenses. To cut a long story short,
-they use a spherical mirror and correct for the aberration. This doesn't make
-them cheap, however. 
-
-#### Telescope specifications.
  - Typically, as long as the telescope is small, and has sufficient focal length,
 one could get away with a spherical mirror. All other things being equal, a
 parabolic mirror will certainly outshine an uncorrected spherical mirror.
 
 #### Magnification, and how it is misinterpreted.
 
+#### What each kind has to offer
 Each of these three kinds has their own advantages and disadvantages.
 
 ### Essential Accessories 
@@ -113,28 +123,34 @@ Each of these three kinds has their own advantages and disadvantages.
 - RACI finders
 
 ### Optional Accessories
-#### Dew Heater
-#### Polar Alignment Scope
+#### Dew Heaters
+#### Polar Alignment Scopes
 #### Collimation Tools
 #### Cleaning Tools
+#### Observing Chairs
 #### "Advanced" Accessories
     + Filters
     + Camera Adapters
     + What else?
 
 ### Buying a Telescope
+#### To Ponder Before Buying
 - Budget
 - Size, Weight & Portability
 - Use
 - Accessories
+- Vendor/Brand
 - Avoid
     + Buying "Department-Store" telescopes.
     + Completely trusting reviews that do not explain why (or why not) a
       telescope is "good". 
     
-
-### Vendor References
+#### Vendor References
 TBD: The folks from the list. Probably talk to them before mentioning their names here.
+
+#### Post-Buying Checks
+
+### Keeping the Scope Clean
 
 ### Making a Telescope
 TBD: Should this be here? This rightfully deserves a page of its own. Perhaps
