@@ -123,7 +123,7 @@ chromatic aberration. At least one BAS member [has put a 70mm achromat to
 excellent use][7], and recommends it as a first scope.
 
 *Apochromatic Refractors* are expensive. They are definitely not for beginners.
-If you still want to buy one, jump to the [Vendor Reference][#vendor-references]
+If you still want to buy one, jump to the [Vendor Reference](#vendor-references)
 section :)
 
 Refractors grow expensive with aperture; it is difficult to make big lenses,
