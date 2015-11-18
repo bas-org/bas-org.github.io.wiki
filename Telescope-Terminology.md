@@ -72,8 +72,8 @@ excellent use][7], and recommends it as a first scope.
 
 *Apochromatic Refractors* are expensive, and are not really beginner telescopes.
 That said, there's nothing that should prevent you from buying one if you can
-afford it, and really want one. The [Vendor Information](/vendor-information/)
-page should be of some help in this regard.
+afford it, and really want one. The [Vendor Information](/bas-org/bas-org.github.io/wiki/Vendor-Information/) page should be
+of some help in this regard.
 
 Refractors grow expensive with aperture; it is difficult to make big lenses,
 it is far easier to make big mirrors.

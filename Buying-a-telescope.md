@@ -58,7 +58,7 @@ binoculars. Why binoculars?
 [This page][2] has more to say about binoculars.
 
 It is usually a good idea to get familiar with some telescope terms, and what
-they mean, before buying a telescope. The [Telescope Terminology](/Telescope-Terminology/) page should
+they mean, before buying a telescope. The [Telescope Terminology](/bas-org/bas-org.github.io/wiki/Telescope-Terminology/) page should
 help. The rest of this guide assumes that you are familiar with at least some
 telescope terminology.
 
@@ -76,7 +76,7 @@ telescope terminology.
     + 45-degree diagonals. They're good for terrestrial viewing, but are uncomfortable for astronomy.
     
 #### Vendor References
-Please consult the [Vendor Information][/Vendor-Information/] page.
+Please consult the [Vendor Information](/bas-org/bas-org.github.io/wiki/Vendor-Information/) page.
 
 #### Post-Buying Checks
 ##### The Star Test
