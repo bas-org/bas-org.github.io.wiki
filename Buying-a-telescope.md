@@ -8,7 +8,7 @@ the *minimum information needed to ask the right questions* before investing in
 a telescope. 
 
 If you've already made up your mind that you want to buy a telescope, then jump
-straight to the [Vendor Information](/Vendor-Information/) page. If not, read
+straight to the [Vendor Information](/bas-org/bas-org.github.io/wiki/Vendor-Information/) page. If not, read
 on.
 
 This guide by itself is probably not enough to help you buy a telescope; but it
