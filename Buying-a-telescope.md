@@ -8,7 +8,7 @@ the *minimum information needed to ask the right questions* before investing in
 a telescope. 
 
 If you've already made up your mind that you want to buy a telescope, then jump
-straight to the [Vendor References](#vendor-references) section. If not, read
+straight to the [Vendor Information](/Vendor-Information/) page. If not, read
 on.
 
 This guide by itself is probably not enough to help you buy a telescope; but it
@@ -58,7 +58,7 @@ binoculars. Why binoculars?
 [This page][2] has more to say about binoculars.
 
 It is usually a good idea to get familiar with some telescope terms, and what
-they mean, before buying a telescope. The [Telescope Terminology][3] page should
+they mean, before buying a telescope. The [Telescope Terminology](/Telescope-Terminology/) page should
 help. The rest of this guide assumes that you are familiar with at least some
 telescope terminology.
 
@@ -76,7 +76,7 @@ telescope terminology.
     + 45-degree diagonals. They're good for terrestrial viewing, but are uncomfortable for astronomy.
     
 #### Vendor References
-TBD: The folks from the list. Probably talk to them before mentioning their names here.
+Please consult the [Vendor Information][/Vendor-Information/] page.
 
 #### Post-Buying Checks
 ##### The Star Test
@@ -92,4 +92,4 @@ just mention the possibility here?
 
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
-[3]: ./Intro-telescopes.md "Telescope Terminology"
+[3]: (/Telescope-Terminology/) "Telescope Terminology"

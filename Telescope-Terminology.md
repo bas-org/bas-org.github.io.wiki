@@ -4,7 +4,7 @@
 
 This is a concise introduction to telescope terminology. It is neither
 comprehensive nor complete. The intent is to provide a quick run-through
-of commonly-used telescope terms. 
+of commonly used telescope terms. 
 
 ### Telescopes
 A telescope collects light from a distant source, and focusses it into an
@@ -47,11 +47,11 @@ the point where the light is brought to focus.
 It is simply the ratio of the focal length to the aperture.
 
 A telescope could probably be described as a *127mm f/12.1 telescope*,
-or as a telescope with *aperture of 127mm, and 1540mm focal length*. Both
+or as a telescope with *127mm aperture, and 1540mm focal length*. Both
 descriptions are exactly the same.
 
-You might also come across the terms *slow-* and *fast-* telescope. A "slow"
-telescope has a bigger f/ratio than a "fast" scope.
+You might also come across the terms *slow* and *fast* telescope. A "slow"
+telescope has a bigger f/number than a "fast" scope.
 
 **Magnification** is the ratio of the telescope's focal length to the focal
 length of the eyepiece being used to view through the 'scope. So if you use
@@ -72,8 +72,8 @@ excellent use][7], and recommends it as a first scope.
 
 *Apochromatic Refractors* are expensive, and are not really beginner telescopes.
 That said, there's nothing that should prevent you from buying one if you can
-afford it, and really want one. The [Vendor Reference](#vendor-references)
-section should be of some help in this regard.
+afford it, and really want one. The [Vendor Information](/vendor-information/)
+page should be of some help in this regard.
 
 Refractors grow expensive with aperture; it is difficult to make big lenses,
 it is far easier to make big mirrors.
@@ -90,6 +90,11 @@ of similar size. They offer easy portability, and reasonably good image quality.
 They are also more expensive than Reflectors.
 
 ### Essential Accessories 
+Typically, a "telescope" is just the optical tube. In addition, one also needs
+an *eyepiece* to see through the telescope, and a *mount* to hold the optical
+tube assembly. In most cases, one will also need a *finderscope*. This is the
+minimum setup needed to make astronomical observations.
+
 #### The Mount
 - Alt-Az 
   + Mention Dobs here
@@ -97,8 +102,8 @@ They are also more expensive than Reflectors.
 - Comparison
 - GoTo
 - Push-To
-    + Orion XT?i
     + SkEye
+    + Orion XT?i
     + What else?
 
 #### Eyepieces
