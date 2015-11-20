@@ -66,11 +66,11 @@ When choosing a telescope, **ignore magnification**. Aperture is more
 important.
 
 #### Comparison
-*Achromatic Refractors* are (relatively) inexpensive. They also suffer from
+**Achromatic Refractors** are (relatively) inexpensive. They also suffer from
 chromatic aberration. At least one BAS member [has put a 70mm achromat to
 excellent use][7], and recommends it as a first scope.
 
-*Apochromatic Refractors* are expensive, and are not really beginner telescopes.
+**Apochromatic Refractors** are expensive, and are not really beginner telescopes.
 That said, there's nothing that should prevent you from buying one if you can
 afford it, and really want one. The [Vendor Information](/bas-org/bas-org.github.io/wiki/Vendor-Information/) page should be
 of some help in this regard.
@@ -78,22 +78,22 @@ of some help in this regard.
 Refractors grow expensive with aperture; it is difficult to make big lenses,
 it is far easier to make big mirrors.
 
-*Newtonian Reflectors* probably offer the best bang-for-buck with respect to
+**Newtonian Reflectors** probably offer the best bang-for-buck with respect to
 aperture. They also gain bulk with increasing aperture, and lose a little on
 portability. This is subjective, however - the best way to understand this is
 to actually look at a scope in person. If you can carry it comfortably, ignore
 the previous discussion.
 
-*Maksutov- (and Schmidt-) Cassegrains* are compact, and approach refractors in
+**Maksutov- (and Schmidt-) Cassegrains** are compact, and approach refractors in
 image quality. The images are a little less bright than those from a Reflector
 of similar size. They offer easy portability, and reasonably good image quality.
 They are also more expensive than Reflectors.
 
 ### Essential Accessories 
 Typically, a "telescope" is just the optical tube, also referred to as the
-*Optical Tube Assembly (OTA)*. In addition, one also needs an *eyepiece* to see
-through the telescope, and a *mount* to support the optical tube assembly. In
-most cases, one will also need a *finderscope*. This is the minimum setup needed
+**Optical Tube Assembly (OTA)**. In addition, one also needs an **eyepiece** to see
+through the telescope, and a **mount** to support the optical tube assembly. In
+most cases, one will also need a **finderscope**. This is the minimum setup needed
 to make astronomical observations.
 
 #### Telescope Mounts
@@ -102,19 +102,19 @@ aim the telescope at any point in the sky.
 
 ##### Altitude-Azimuth (Alt-Az) Mounts
 Alt-Az mounts allow the telescope to be moved along two axes of rotation. These
-are the horizontal axis or the *azimuth*, and the vertical axis or the
-*altitude* axis.
+are the horizontal axis or the **azimuth**, and the vertical axis or the
+**altitude** axis.
 
-A common kind of Alt-Az mount uses an L-shaped *mount head* sitting on a tripod.
+A common kind of Alt-Az mount uses an L-shaped **mount head** sitting on a tripod.
 The telescope is attached to the mount head by a metal dovetail and screws. The
 dovetail can either be an integral part of the scope's body (typically the case
-with small catadioptrics), or is holds the telescope via *tube rings*. 
+with small catadioptrics), or is holds the telescope via **tube rings**. 
 
-Some Alt-Az mounts come with *slow-motion controls* which allow you to lock the
+Some Alt-Az mounts come with **slow-motion controls** which allow you to lock the
 main altitude and azimuth controls, and make small changes in the altitude and
 azimuth axes.
 
-A *Dobsonian Telescope* is an Alt-Az mounted Newtonian Reflector. Instead of
+A **Dobsonian Telescope** is an Alt-Az mounted Newtonian Reflector. Instead of
 mounting the telescope on a separate mount-head and tripod, the OTA and mount
 are part of the same construction. In the simplest design, the altitude motion
 is provided by a pair of circular bearings located on either side of the OTA.
@@ -126,7 +126,7 @@ from this basic design.
 The Earth's rotation (about a tilted axis) manifests itself in the apparent
 motion of heavenly bodies in the sky. At any location on the Earth, objects in
 the sky describe a circular path from East to West. This circle is identical to
-the latitude parallel of the location, and has the *North Celestial Pole (NCP)*
+the latitude parallel of the location, and has the **North Celestial Pole (NCP)**
 as its centre. Objects in the sky move along this circular path at the rate of
 15 degrees an hour. (The Earth completes one rotation - 360 degrees - in
 approximately 24 hours.)
@@ -142,21 +142,21 @@ object with an Alt-Az mount, one must make small (stepwise) motions in *both*
 the altitude and azimuth axes to approximate the motion of the object. An effect
 of this approximation is that during the process of tracking, the OTA rotates
 about *its* axis. This causes the view in the eyepiece to rotate as well. This
-phenomenon is called *field rotation*.
+phenomenon is called **field rotation**.
 
 ##### Equatorial Mounts
 Equatorial mounts are similar to Alt-Az mounts in the sense that they too allow
 motion about two (orthogonal) axes of rotation. One axis is oriented at right
 angles to the latitude parallel, pointing at the NCP. This axis is called the
-*Right Ascension (RA) axis*. The other axis is called the *Declination (Dec)
-axis*.
+**Right Ascension (RA) axis**. The other axis is called the **Declination (Dec)
+axis**.
 
 The telescope is aimed by moving it along the RA and Dec axes. Once an object
 of interest is located, it can be tracked by rotating the telescope about the
 RA axis at the rate of 15 degrees an hour, from East to West.
 
-The process of aligning the RA axis to point at the NCP is called *polar
-alignment*.
+The process of aligning the RA axis to point at the NCP is called **polar
+alignment**.
 
 TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
 
