@@ -90,26 +90,88 @@ of similar size. They offer easy portability, and reasonably good image quality.
 They are also more expensive than Reflectors.
 
 ### Essential Accessories 
-Typically, a "telescope" is just the optical tube. In addition, one also needs
-an *eyepiece* to see through the telescope, and a *mount* to hold the optical
-tube assembly. In most cases, one will also need a *finderscope*. This is the
-minimum setup needed to make astronomical observations.
+Typically, a "telescope" is just the optical tube, also referred to as the
+*Optical Tube Assembly (OTA)*. In addition, one also needs an *eyepiece* to see
+through the telescope, and a *mount* to support the optical tube assembly. In
+most cases, one will also need a *finderscope*. This is the minimum setup needed
+to make astronomical observations.
 
-#### The Mount
-- Alt-Az 
-  + Mention Dobs here
-- Equatorial (GEMs, Fork Mounts, etc.)
-- Comparison
-- GoTo
-- Push-To
-    + SkEye
-    + Orion XT?i
-    + What else?
+#### Telescope Mounts
+The telescope mount needs to support the telescope, and also needs to be able to
+aim the telescope at any point in the sky.
+
+##### Altitude-Azimuth (Alt-Az) Mounts
+Alt-Az mounts allow the telescope to be moved along two axes of rotation. These
+are the horizontal axis or the *azimuth*, and the vertical axis or the
+*altitude* axis.
+
+A common kind of Alt-Az mount uses an L-shaped *mount head* sitting on a tripod.
+The telescope is attached to the mount head by a metal dovetail and screws. The
+dovetail can either be an integral part of the scope's body (typically the case
+with small catadioptrics), or is holds the telescope via *tube rings*. 
+
+Some Alt-Az mounts come with *slow-motion controls* which allow you to lock the
+main altitude and azimuth controls, and make small changes in the altitude and
+azimuth axes.
+
+A *Dobsonian Telescope* is an Alt-Az mounted Newtonian Reflector. Instead of
+mounting the telescope on a separate mount-head and tripod, the OTA and mount
+are part of the same construction. In the simplest design, the altitude motion
+is provided by a pair of circular bearings located on either side of the OTA.
+These altitude bearings sit in a *rocker box*, which itself sits atop a bigger
+*azimuth bearing*. More complicated designs are possible, but they all derive
+from this basic design.
+
+##### The Apparent Motion of Heavenly Bodies in the Sky
+The Earth's rotation (about a tilted axis) manifests itself in the apparent
+motion of heavenly bodies in the sky. At any location on the Earth, objects in
+the sky describe a circular path from East to West. This circle is identical to
+the latitude parallel of the location, and has the *North Celestial Pole (NCP)*
+as its centre. Objects in the sky move along this circular path at the rate of
+15 degrees an hour. (The Earth completes one rotation - 360 degrees - in
+approximately 24 hours.)
+
+Owing to this apparent motion, if you aim a telescope at any point in the sky,
+and lock its position, the object being viewed at will eventually move out of
+the telescope's field of view. This can happen in as little as a few seconds.
+*[TODO: show the math. Or not? Maybe not. This is a beginner's document.]*
+
+While an Alt-Az mount provides for circular motion along two axes, neither axis
+lies in the same plane as the latitude parallel. In order to track a heavenly
+object with an Alt-Az mount, one must make small (stepwise) motions in *both*
+the altitude and azimuth axes to approximate the motion of the object. An effect
+of this approximation is that during the process of tracking, the OTA rotates
+about *its* axis. This causes the view in the eyepiece to rotate as well. This
+phenomenon is called *field rotation*.
+
+##### Equatorial Mounts
+Equatorial mounts are similar to Alt-Az mounts in the sense that they too allow
+motion about two (orthogonal) axes of rotation. One axis is oriented at right
+angles to the latitude parallel, pointing at the NCP. This axis is called the
+*Right Ascension (RA) axis*. The other axis is called the *Declination (Dec)
+axis*.
+
+The telescope is aimed by moving it along the RA and Dec axes. Once an object
+of interest is located, it can be tracked by rotating the telescope about the
+RA axis at the rate of 15 degrees an hour, from East to West.
+
+The process of aligning the RA axis to point at the NCP is called *polar
+alignment*.
+
+TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
+
+##### GoTo Mounts
+
+##### Push-To
+- SkEye
+- Orion XT?i
+- What else?
+
+##### Equatorial Platforms
+
+##### Comparison
 
 #### Eyepieces
-- Kellners
-- Plossls
-- Field of View
 
 #### Finderscopes
 - The ubiquitous (and useless) 6x30
@@ -130,7 +192,6 @@ minimum setup needed to make astronomical observations.
 - Eyepiece Filters
 - Camera Adapters
 - What else?
-
 
 
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"

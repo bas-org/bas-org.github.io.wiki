@@ -1,5 +1,7 @@
 ## Vendor Information
 
+    ** [ Draft pending completion ] **
+
 ### Telescope Vendors
 TBD: Talk to the folks on the list, and make sure that they are OK with having
 their contact info put up here.
