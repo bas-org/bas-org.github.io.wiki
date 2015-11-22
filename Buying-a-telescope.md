@@ -172,20 +172,20 @@ is more difficult than collimating a reflector.
 
 ##### Accessories
 + Collimation Tools 
-Newtonian reflectors need collimation every now and then. Most reflectors come
-with a collimation cap, which should be sufficient to perform satisfactory
-collimation. More expensive collimation tools like Laser Collimators and
-Barlowed Lasers are available as well. 
+  Newtonian reflectors need collimation every now and then. Most reflectors come
+  with a collimation cap, which should be sufficient to perform satisfactory
+  collimation. More expensive collimation tools like Laser Collimators and
+  Barlowed Lasers are available as well. 
 
 + Cleaning Tools
-For most purposes, an air blower (of the photographic kind) and a *soft*
-camel-hair brush should do. Do make sure to perform the "cheek test" on the
-brush - poking at your cheek with the brush should not cause any bristly
-feeling. If it's soft enough for your cheek, it's OK to use it on your mirror as
-well.
+  For most purposes, an air blower (of the photographic kind) and a *soft*
+  camel-hair brush should do. Do make sure to perform the "cheek test" on the
+  brush - poking at your cheek with the brush should not cause any bristly
+  feeling. If it's soft enough for your cheek, it's OK to use it on your mirror as
+  well.
 
-More complicated cleaning might be needed on an infrequent basis. This is
-detailed elsewhere.
+  More complicated cleaning might be needed on an infrequent basis. This is
+  detailed elsewhere.
 
 ##### Avoid
 + Buying "Department-Store" telescopes which are marketed solely on the basis of
