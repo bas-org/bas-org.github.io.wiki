@@ -83,7 +83,7 @@ in which case you *probably* do not need to buy anything more.
 
 #### To Ponder Before Buying
 
-**Disclaimers**
+##### Disclaimers
 The prices mentioned below are current as on the time of writing (Nov 2015).
 
 The prices mentioned below are necessarily approximate, and are meant to give
@@ -94,7 +94,7 @@ The ultimate buying decision is that of the buyer. Please do not take the
 recommendations below at face value - instead, use them (and this guide) as an
 aid to do your homework before arriving at a buying decision.
 
-**Budget**
+##### Budget
 If budget is your limiting consideration, then the buckets of your interest are
 roughly Rs. 13K, and Rs. 23K. If your budget is smaller than Rs. 13K, *and* you
 do not already possess a pair of binoculars, you are encouraged to read the
@@ -109,7 +109,7 @@ If you're willing to stretch your budget roughly twofold, a good "middle path"
 choice would be a 6" Dobsonian telescope. This should typically set you back by
 around Rs. 23000.
 
-**Size, Weight & Portability**
+##### Size, Weight & Portability
 + As a rule of thumb, **do not** buy a refractor with optics sized smaller than
   70mm. You *will* read that any telescope is a worthwhile investment, even if
   it's "just" a 50mm refractor. This statement is true. The trouble with smaller
@@ -137,7 +137,7 @@ around Rs. 23000.
   accuracy after being aligned. Some of them will not work without power, and
   do not permit manual slewing either.
 
-**Use/Interest**
+##### Use/Interest
 All telescopes do not perform equally well on all kinds of targets. Broadly, one
 could speak of *Planetary Observation* and *Deep-Sky Observation*.
 
@@ -152,7 +152,7 @@ Here too, a good "middle path" choice is a 6" Reflector. Most available 6" Dobs
 seem to be figured at f/8 or thereabouts, making them slightly on the longer
 side.
 
-**Maintenance**
+##### Maintenance
 Refractors need the least maintenance.
 
 Reflectors need to be collimated fairly often. Collimation is a simple
@@ -165,12 +165,12 @@ them by comparing the stated focal length of the telescope to the physical
 length of its tube. If the tube length is a *lot* lesser than the focal length,
 the scope is a Jones-Bird. **Note:** There is nothing inherently wrong with the
 Jones-Bird design; it is just that most low-end scopes using this design are
-badly done. See [5][5] and [6][6] for more details.
+badly done. See References [5][5] and [6][6] for more details.
 
 Maks and SCTs usually do not need to be collimated. Collimating a Mak, however,
 is more difficult than collimating a reflector.
 
-**Accessories**
+##### Accessories
 + Collimation Tools 
 Newtonian reflectors need collimation every now and then. Most reflectors come
 with a collimation cap, which should be sufficient to perform satisfactory
@@ -187,7 +187,7 @@ well.
 More complicated cleaning might be needed on an infrequent basis. This is
 detailed elsewhere.
 
-**Avoid**
+##### Avoid
 + Buying "Department-Store" telescopes which are marketed solely on the basis of
   their magnification.
 + Trusting reviews that do not explain why (or why not) a telescope is "good". 
