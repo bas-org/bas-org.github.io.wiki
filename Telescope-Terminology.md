@@ -4,7 +4,7 @@
 
 This is a concise introduction to telescope terminology. It is neither
 comprehensive nor complete. The intent is to provide a quick run-through
-of commonly used telescope terms. 
+of commonly used telescope terms.
 
 ### Telescopes
 A telescope collects light from a distant source, and focusses it into an
@@ -13,8 +13,7 @@ done by using a system of mirrors, lenses, or both.
 
 #### Kinds of Telescopes 
 There are broadly three kinds of telescopes - reflectors, refractors, and
-hybrids. The last kind should properly be called catadioptric, but we'll stick
-to the simpler alternative name.
+catadioptrics.
 
 **[Refractors][3]** use a system of lenses to focus an image onto the eyepiece.
 Inexpensive **achromatic refractors** suffer from chromatic aberration (CA). 
@@ -26,10 +25,10 @@ eyepiece.  The bigger mirror, called the *primary* can either be parabolic or
 spherical in shape. A [Dob][6], short for Dobson(ian) Telescope, is a popular
 kind of Newtonian Reflector.
 
-**[Hybrids][5]** use a system of both mirrors and lenses. They have a spherical
-mirror and a corrector for the spherical mirror. They are usually smaller than
-comparable Reflectors or Refractors. Maksutov-Cassegrains (Maks or MCTs), and
-Schmidt-Cassegrains (SCTs) are two popular kinds of hybrids.
+**[Catadioptrics][5]** use a system of both mirrors and lenses. They have a
+spherical mirror and a corrector for the spherical mirror. They are usually
+smaller than comparable Reflectors or Refractors. Maksutov-Cassegrains (Maks or
+MCTs), and Schmidt-Cassegrains (SCTs) are two popular kinds of catadioptrics.
 
 #### Telescope Specifications
 Telescopes are primarily specified by their *aperture* and *focal length*.
@@ -37,8 +36,8 @@ Telescopes are primarily specified by their *aperture* and *focal length*.
 **Aperture** is the diameter of the telescope's *objective (or primary)* mirror
 or lens. It is specified in mm or inches. Typically, the bigger the aperture,
 the greater the telescope's light-gathering ability, as also its ability to
-resolve fine details. This is usually a good thing. The only catch is, with
-bigger aperture, the telescope becomes heavier and bulkier.
+resolve fine details. This is usually a good thing. With bigger aperture, however,
+the telescope becomes heavier and bulkier.
 
 The **Focal Length** of a telescope is the distance between the objective and
 the point where the light is brought to focus.
@@ -62,7 +61,7 @@ As magnification increases, the brightness of the image decreases. *High
 Magnification* is not necessarily a good thing. Also, there are limits to
 the magnification one can extract from a telescope of a given aperture.
 
-When choosing a telescope, **ignore magnification**. Aperture is more
+When choosing a telescope, *ignore magnification*. Aperture is more
 important.
 
 #### Comparison
@@ -85,16 +84,17 @@ to actually look at a scope in person. If you can carry it comfortably, ignore
 the previous discussion.
 
 **Maksutov- (and Schmidt-) Cassegrains** are compact, and approach refractors in
-image quality. The images are a little less bright than those from a Reflector
-of similar size. They offer easy portability, and reasonably good image quality.
-They are also more expensive than Reflectors.
+image quality. The images might be a little less bright than those from a
+Reflector of similar size. They are very portable, and also more expensive than
+Reflectors.
 
 ### Essential Accessories 
 Typically, a "telescope" is just the optical tube, also referred to as the
 **Optical Tube Assembly (OTA)**. In addition, one also needs an **eyepiece** to see
 through the telescope, and a **mount** to support the optical tube assembly. In
 most cases, one will also need a **finderscope**. This is the minimum setup needed
-to make astronomical observations.
+to make astronomical observations. Depending upon the telescope, one might also
+need a **Star Diagonal**.
 
 #### Telescope Mounts
 The telescope mount needs to support the telescope, and also needs to be able to
@@ -134,7 +134,6 @@ approximately 24 hours.)
 Owing to this apparent motion, if you aim a telescope at any point in the sky,
 and lock its position, the object being viewed at will eventually move out of
 the telescope's field of view. This can happen in as little as a few seconds.
-*[TODO: show the math. Or not? Maybe not. This is a beginner's document.]*
 
 While an Alt-Az mount provides for circular motion along two axes, neither axis
 lies in the same plane as the latitude parallel. In order to track a heavenly
@@ -145,15 +144,18 @@ about *its* axis. This causes the view in the eyepiece to rotate as well. This
 phenomenon is called **field rotation**.
 
 ##### Equatorial Mounts
-Equatorial mounts are similar to Alt-Az mounts in the sense that they too allow
-motion about two (orthogonal) axes of rotation. One axis is oriented at right
-angles to the latitude parallel, pointing at the NCP. This axis is called the
-**Right Ascension (RA) axis**. The other axis is called the **Declination (Dec)
-axis**.
+Equatorial mounts also allow motion about two (orthogonal) axes of rotation. One
+axis is oriented at right angles to the latitude parallel, pointing at the NCP.
+This axis is called the **Right Ascension (RA) axis**. The other axis is called
+the **Declination (Dec) axis**. Rotational motion about the RA axis tracks the
+latitude parallel at the telescope's location.
 
 The telescope is aimed by moving it along the RA and Dec axes. Once an object
 of interest is located, it can be tracked by rotating the telescope about the
-RA axis at the rate of 15 degrees an hour, from East to West.
+RA axis at the rate of 15 degrees an hour, from East to West. This motion
+compensates for the Earth's rotation.
+
+Equatorial mounts *do not suffer from field rotation*.
 
 The process of aligning the RA axis to point at the NCP is called **polar
 alignment**.
@@ -174,10 +176,12 @@ TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
 #### Eyepieces
 
 #### Finderscopes
-- The ubiquitous (and useless) 6x30
+- Achromatic finders
 - Red-Dot finders
 - Telrads
 - RACI finders
+
+#### Diagonals
 
 ### Optional Accessories
 - Barlows 
@@ -186,11 +190,10 @@ TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
 - Collimation Tools
 - Cleaning Tools
 - Observing Chairs
-- Solar Filters
+- Solar Filters (mention solar telescopes here)
 
 #### "Advanced" Accessories
 - Eyepiece Filters
-- Camera Adapters
 - What else?
 
 
