@@ -72,6 +72,10 @@ location in the city.
 
 If you want more objects to look at, then References [11] and [12] should help.
 
+If you would like a taste of *what* you can see through binoculars, Rony de
+Laet's [Binocular Sketches][13] are illuminating, to say the least. Please do
+note that these observations were mostly done under dark skies.
+
 ### Binocular Specifications
 Binoculars are primarily specified in terms of their **Magnification** and
 **Aperture**. A pair of 10x50 binoculars refers to binoculars with **10x
@@ -366,3 +370,18 @@ coloured or perfumed tissues, or tissue that is too stiff.
 10. [Binocular Telescopes](http://www.binoscopes.de/)
 11. [Ed Zarenski's list of 100 Binocular Deep-Sky Objects](http://www.cloudynights.com/documents/binocular.pdf)
 12. [The Binocular Sky: Object Search](http://www.binocularsky.com/binoc_object_query.php)
+13. [Rony de Laet: My Binocular Sketches](http://rodelaet.xtreemhost.com/binocular_astronomy.html)
+
+[1]:   http://www.oberwerk.com/support/collimate.htm "Collimation Guide for Oberwerk Binoculars"
+[2]:   http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408 "Collimating Binoculars (CloudyNights)"
+[3]:   http://binocularsky.com/binoc_hold.php "How to Hand-Hold a Binocular"
+[4]:   http://www.binocularsky.com/binoc_mount.php "Mounting Binoculars for Astronomy"
+[5]:   http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories-ebook/dp/B00DNKY17W/ref=sr_1_1?ie=UTF8&qid=1447297093&sr=8-1&keywords=star+ware "Philip Harrington, Star Ware, 4th Ed."
+[6]:   http://www.garyseronik.com/?q=node/25 "Gary Seronik, Review: Canon Image-Stabilized Binoculars"
+[7]:   http://www.garyseronik.com/?q=node/172 "Gary Seronik, Review: Fujinon Techno-Stabi Binoculars"
+[8]:   http://www.zeiss.com/sports-optics/en_de/hunting/binoculars/specialist-binoculars/20x60-binoculars.html#inpagetabs-1%23Position-3 "Zeiss 20x60 T * S Image Stabilization Binoculars"
+[9]:   http://www.bigbinoculars.com/100mm-150mm.htm "Oberwerk: Binoculars sized from 100mm - 150mm"
+[10]:  http://www.binoscopes.de/ "Binocular Telescopes"
+[11]:  http://www.cloudynights.com/documents/binocular.pdf "Ed Zarenski's list of 100 Binocular Deep-Sky Objects"
+[12]:  http://www.binocularsky.com/binoc_object_query.php "The Binocular Sky: Object Search"
+[13]:  http://rodelaet.xtreemhost.com/binocular_astronomy.html "Rony de Laet: My Binocular Sketches"
