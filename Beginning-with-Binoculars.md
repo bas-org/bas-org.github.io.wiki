@@ -74,7 +74,9 @@ If you want more objects to look at, then References [11] and [12] should help.
 
 If you would like a taste of *what* you can see through binoculars, Rony de
 Laet's [Binocular Sketches][13] are illuminating, to say the least. Please do
-note that these observations were mostly done under dark skies.
+note that these observations were mostly done under dark skies, and with mounted
+binoculars. That said, the sketches give you an idea of what can be achieved
+with binoculars.
 
 ### Binocular Specifications
 Binoculars are primarily specified in terms of their **Magnification** and
@@ -358,19 +360,19 @@ just damp. The process should *not* leave streaks on your glass. Do not use
 coloured or perfumed tissues, or tissue that is too stiff.
 
 ### References
-1.  [Collimation Guide for Oberwerk Binoculars](http://www.oberwerk.com/support/collimate.htm)
-2.  ["Collimating" Binoculars (CloudyNights)](http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408)
-3.  [How to Hand-Hold a Binocular](http://binocularsky.com/binoc_hold.php)
-4.  [Mounting Binoculars for Astronomy](http://www.binocularsky.com/binoc_mount.php)
-5.  [Philip Harrington, Star Ware, 4th Ed.](http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories-ebook/dp/B00DNKY17W/ref=sr_1_1?ie=UTF8&qid=1447297093&sr=8-1&keywords=star+ware)
-6.  [Gary Seronik, Review: Canon Image-Stabilized Binoculars](http://www.garyseronik.com/?q=node/25)
-7.  [Gary Seronik, Review: Fujinon Techno-Stabi Binoculars](http://www.garyseronik.com/?q=node/172)
-8.  [Zeiss 20x60 T\* S Image Stabilization Binoculars](http://www.zeiss.com/sports-optics/en_de/hunting/binoculars/specialist-binoculars/20x60-binoculars.html#inpagetabs-1%23Position-3)
-9.  [Oberwerk: Binoculars sized from 100mm - 150mm ](http://www.bigbinoculars.com/100mm-150mm.htm)
-10. [Binocular Telescopes](http://www.binoscopes.de/)
-11. [Ed Zarenski's list of 100 Binocular Deep-Sky Objects](http://www.cloudynights.com/documents/binocular.pdf)
-12. [The Binocular Sky: Object Search](http://www.binocularsky.com/binoc_object_query.php)
-13. [Rony de Laet: My Binocular Sketches](http://rodelaet.xtreemhost.com/binocular_astronomy.html)
+1.  [Collimation Guide for Oberwerk Binoculars][1]
+2.  ["Collimating" Binoculars (CloudyNights)][2]
+3.  [How to Hand-Hold a Binocular][3]
+4.  [Mounting Binoculars for Astronomy][4]
+5.  [Philip Harrington, Star Ware, 4th Ed.][5]
+6.  [Gary Seronik, Review: Canon Image-Stabilized Binoculars][6]
+7.  [Gary Seronik, Review: Fujinon Techno-Stabi Binoculars][7]
+8.  [Zeiss 20x60 T\* S Image Stabilization Binoculars][8]
+9.  [Oberwerk: Binoculars sized from 100mm - 150mm ][9]
+10. [Binocular Telescopes][10]
+11. [Ed Zarenski's list of 100 Binocular Deep-Sky Objects][11]
+12. [The Binocular Sky: Object Search][12]
+13. [Rony de Laet's Binocular Sketches][13]
 
 [1]:   http://www.oberwerk.com/support/collimate.htm "Collimation Guide for Oberwerk Binoculars"
 [2]:   http://www.cloudynights.com/page/articles/cat/articles/how-to/%E2%80%9Ccollimating%E2%80%9D-binoculars-r408 "Collimating Binoculars (CloudyNights)"
