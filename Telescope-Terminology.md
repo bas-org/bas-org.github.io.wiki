@@ -204,3 +204,4 @@ TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
 [5]: https://en.wikipedia.org/wiki/Catadioptric_system "Wikipedia on Catadioptrics"
 [6]: https://en.wikipedia.org/wiki/Dobsonian_telescope "Wikipedia on Dobsonian Telescopes"
 [7]: https://groups.google.com/d/msg/b-a-s/4W_q6baxeB0/ejz_sD2pCQAJ "Post from BAS discussion on buying telescopes"
+[8]: http://www.chuckhawks.com/telescope_formulas.htm "Chuck Hawks, Simple Formulas for the Telescope Owner"
