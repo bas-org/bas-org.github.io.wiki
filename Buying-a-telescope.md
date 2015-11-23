@@ -5,7 +5,7 @@ Karthik Subramanian, karthik !remove spaces! 301176 !+! bas !AT! gmail !DOT! com
 
 The objective of this article is to provide the **first-time telescope buyer** with
 the *minimum information needed to ask the right questions* before investing in
-a telescope. 
+a telescope.
 
 Please note that this article only covers equipment for visual observation.
 It does *not* cover equipment for astrophotography.
@@ -29,7 +29,7 @@ telescope and decide later that amateur astronomy is not for you, you're stuck
 with the scope until you find someone who will buy it from you.
 
 Many beginners approach a telescope with very high expectations. No matter how
-expensive the telescope is, it cannot do certain things. 
+expensive the telescope is, it cannot do certain things.
 
 For one, what you see at the eyepiece will *not* be anything like the colourful
 photographs you see taken from the Hubble Space Telescope. In fact, most of what
@@ -40,6 +40,22 @@ images. Cameras can, however - but that's the subject of another discussion.
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
 smaller than a single whole piece of black pepper.
+
+Enough with the negativity. What *can* you see through a telescope? The best way
+of answering this question for yourself is to attend a star party. In addition,
+one could check out Michael Vlasov's [What You Can See With Different
+Telescopes][9], and Joe Roberts' [Simulated Telescope Planet Images][10].
+
+A word of caution: the sketches in the links above show you views that *can* be
+achieved with a telescope. The views are real, other people besides the original
+sketcher(s) have seen them, /and/ documented them.  Please do keep in mind that
+it takes a lot of practice to actually achieve these views.
+
+Inspired by the sketches, you might take your newly-acquired scope to your
+rooftop and hunt for say, Andromeda. In all probability, you will see just a
+grey blob. Many factors affect the view in your telescope - some, like the
+equipment, and its care, are in our control. Others, like the location (or the
+lack thereof), or the weather, are not entirely so.
 
 **Please try and look through a telescope or two, to appreciate what you're
 getting into before you put down your money. One way of doing this is to attend
@@ -55,16 +71,15 @@ binoculars. Why binoculars?
 + Binoculars are relatively inexpensive as compared to a telescope.
 + Binoculars are multipurpose. Should you decide that amateur astronomy is
   not for you, chances are that you will still not regret your binocular
-  purchase, and will continue to use them in other pursuits. 
+  purchase, and will continue to use them in other pursuits.
 
 [This page][2] has more to say about binoculars.
 
+### Buying a Telescope
 It is usually a good idea to get familiar with some telescope terms, and what
 they mean, before buying a telescope. The [Telescope Terminology](/bas-org/bas-org.github.io/wiki/Telescope-Terminology/) page should
 help. The rest of this guide assumes that you are familiar with at least some
 telescope terminology.
-
-### Buying a Telescope
 
 #### Some General Remarks
 More aperture is a good thing to have. With more aperture comes more
@@ -125,7 +140,7 @@ around Rs. 23000.
   two pieces at the most. However, you should verify that this will indeed work
   for you before investing in a Dob. If portability is your overarching concern,
   you might want to consider a small (5" or thereabouts) Mak or SCT.
-   
+
 + "Starter" mounts are usually underprovisioned. Buying a well-provisioned mount
   will let you buy a second (bigger) telescope in the future without having to buy
   a mount for it. (Assuming that you do not want to use both telescopes
@@ -171,12 +186,12 @@ Maks and SCTs usually do not need to be collimated. Collimating a Mak, however,
 is more difficult than collimating a reflector.
 
 ##### Accessories
-+ Collimation Tools 
++ Collimation Tools
 
   Newtonian reflectors need collimation every now and then. Most reflectors come
   with a collimation cap, which should be sufficient to perform satisfactory
   collimation. More expensive collimation tools like Laser Collimators and
-  Barlowed Lasers are available as well. 
+  Barlowed Lasers are available as well.
 
 + Cleaning Tools
 
@@ -192,11 +207,11 @@ is more difficult than collimating a reflector.
 ##### Avoid
 + Buying "Department-Store" telescopes which are marketed solely on the basis of
   their magnification.
-+ Trusting reviews that do not explain why (or why not) a telescope is "good". 
++ Trusting reviews that do not explain why (or why not) a telescope is "good".
 + Telescopes with a focuser barrel size other than 1.25" or 2".
 + 45-degree diagonals. They're good for terrestrial viewing, but are uncomfortable
   for astronomy.
-    
+
 #### Vendor References
 Please consult the [Vendor Information][4] page.
 
@@ -208,11 +223,11 @@ Please consult the [Vendor Information][4] page.
 
 + Check that the mount is working fine, and slews smoothly.
 
-+ (This test applies to any tripod-mounted telescope). 
++ (This test applies to any tripod-mounted telescope).
   Focus on any object of your choice. Rap the mount near the OTA (or the tube
   rings) with your knuckles - not very hard, but with just enough force to make
   the view in the eyepiece shake. (This shouldn't be too difficult). Count the
-  seconds until the view in the eyepiece settles down. A settling time of 
+  seconds until the view in the eyepiece settles down. A settling time of
   3-5 seconds is good; anything more than 10 seconds is not. If your scope
   takes too long to recover from vibrations, you might have to do something to
   make the mount more steady.
@@ -230,14 +245,22 @@ Please consult the [Vendor Information][4] page.
   Freshly-unpacked Refractors and Catadioptrics should **not** need collimation.
   The best thing to do in such a case is to return the scope.
 
+#### I already bought a scope!
++ Small (50mm/60mm) refractors
++ Jones-Bird Reflectors
+
 ### References
-1. [Philip Harrington, Star Ware (4th Ed).][1]
-2. [Beginning with Binoculars][2]
-3. [Telescope Terminology][3]
-4. [Vendor Information][4]
-5. [CN Thread on Bird-Jones Reflectors][5]
-6. [CN Thread on collimating a Bird-Jones Reflector][6]
-7. [Gary Seronik, "Beginner's Guide to Collimation"][7]
+1.  [Philip Harrington, Star Ware (4th Ed).][1]
+2.  [Beginning with Binoculars][2]
+3.  [Telescope Terminology][3]
+4.  [Vendor Information][4]
+5.  [CN Thread on Bird-Jones Reflectors][5]
+6.  [CN Thread on collimating a Bird-Jones Reflector][6]
+7.  [Gary Seronik, "Beginner's Guide to Collimation"][7]
+8.  [Gary Seronik, "Centre-Dotting Your Scope's Primary Mirror"][8]
+9.  [Michael Vlasov, "What Can You See With Different Scopes"][9]
+10. [Joe Roberts, "Simulated Telescope Planet Images"][10]
+11. [Rony de Laet, "My Binocular Sketches"][11]
 
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
@@ -246,3 +269,7 @@ Please consult the [Vendor Information][4] page.
 [5]: http://www.cloudynights.com/topic/480569-114mm-bird-jones-due-diligence/ "CN Thread on Bird-Jones reflectors"
 [6]: http://www.cloudynights.com/topic/370030-collimate-jones-bird-advice-needed/ "CN Thread on collimating a Bird-Jones reflector"
 [7]: http://www.garyseronik.com/?q=node/169 "Gary Seronik, Beginner's Guide to Collimation"
+[8]: http://www.garyseronik.com/?q=node/168 "Gary Seronik, Centre-Dotting Your Scope's Primary Mirror"
+[9]: http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html "Michael Vlasov, What Can You See With Different Scopes"
+[10]: http://www.rocketroberts.com/astro/scopeview.htm "Joe Roberts, Simulated Telescope Planet Images"
+[11]: http://rodelaet.xtreemhost.com/binocular_astronomy.html "Rony de Laet, Binocular Sketches"
