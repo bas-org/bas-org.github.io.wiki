@@ -35,7 +35,9 @@ For one, what you see at the eyepiece will *not* be anything like the colourful
 photographs you see taken from the Hubble Space Telescope. In fact, most of what
 you see at the eyepiece will be images in varying shades of grey. This isn't
 really the telescope's fault; the human eye cannot perceive colour in very dim
-images. Cameras can, however - but that's the subject of another discussion.
+images. Cameras can, however - but that's the subject of another discussion. [This
+site](http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html) gives
+a good idea of what to expect at the eyepiece of a telescope.
 
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
@@ -136,7 +138,7 @@ around Rs. 23000.
 
 + The ideal starter scope according to many is a 6" Dob. This is indeed a good
   recommendation. Before you go ahead and buy a Dob, please try and see one for
-  yourself. The average person should have no trouble in carrying a 6" Dob, in
+  yourself. A person of typical build should have no trouble in carrying a 6" Dob, in
   two pieces at the most. However, you should verify that this will indeed work
   for you before investing in a Dob. If portability is your overarching concern,
   you might want to consider a small (5" or thereabouts) Mak or SCT.
@@ -149,8 +151,7 @@ around Rs. 23000.
 
 + GoTo mounts are capable of providing *some* of the conveniences of an
   equatorial mount, without weighing as much. Most of them work with reasonable
-  accuracy after being aligned. Some of them will not work without power, and
-  do not permit manual slewing either.
+  accuracy after being aligned.
 
 ##### Use/Interest
 All telescopes do not perform equally well on all kinds of targets. Broadly, one
@@ -182,8 +183,8 @@ the scope is a Jones-Bird. **Note:** There is nothing inherently wrong with the
 Jones-Bird design; it is just that most low-end scopes using this design are
 badly done. See References [5][5] and [6][6] for more details.
 
-Maks and SCTs usually do not need to be collimated. Collimating a Mak, however,
-is more difficult than collimating a reflector.
+Maks and SCTs usually do not need to be collimated in the field. Collimating a Mak
+is more difficult than collimating a Newtonian reflector.
 
 ##### Accessories
 + Collimation Tools
@@ -264,8 +265,8 @@ Please consult the [Vendor Information][4] page.
 
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
-[3]: (/bas-org/bas-org.github.io/wiki/Telescope-Terminology/) "Telescope Terminology"
-[4]: (/bas-org/bas-org.github.io/wiki/Vendor-Information/) "Vendor Information"
+[3]: https://github.com/bas-org/bas-org.github.io/wiki/Telescope-Terminology "Telescope Terminology"
+[4]: https://github.com/bas-org/bas-org.github.io/wiki/Vendor-Information "Vendor Information"
 [5]: http://www.cloudynights.com/topic/480569-114mm-bird-jones-due-diligence/ "CN Thread on Bird-Jones reflectors"
 [6]: http://www.cloudynights.com/topic/370030-collimate-jones-bird-advice-needed/ "CN Thread on collimating a Bird-Jones reflector"
 [7]: http://www.garyseronik.com/?q=node/169 "Gary Seronik, Beginner's Guide to Collimation"
