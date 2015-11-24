@@ -123,7 +123,7 @@ around Rs. 23000.
 
 + The ideal starter scope according to many is a 6" Dob. This is indeed a good
   recommendation. Before you go ahead and buy a Dob, please try and see one for
-  yourself. The average person should have no trouble in carrying a 6" Dob, in
+  yourself. A person of typical build should have no trouble in carrying a 6" Dob, in
   two pieces at the most. However, you should verify that this will indeed work
   for you before investing in a Dob. If portability is your overarching concern,
   you might want to consider a small (5" or thereabouts) Mak or SCT.
@@ -136,8 +136,7 @@ around Rs. 23000.
 
 + GoTo mounts are capable of providing *some* of the conveniences of an
   equatorial mount, without weighing as much. Most of them work with reasonable
-  accuracy after being aligned. Some of them will not work without power, and
-  do not permit manual slewing either.
+  accuracy after being aligned.
 
 ##### Use/Interest
 All telescopes do not perform equally well on all kinds of targets. Broadly, one
@@ -169,8 +168,8 @@ the scope is a Jones-Bird. **Note:** There is nothing inherently wrong with the
 Jones-Bird design; it is just that most low-end scopes using this design are
 badly done. See References [5][5] and [6][6] for more details.
 
-Maks and SCTs usually do not need to be collimated. Collimating a Mak, however,
-is more difficult than collimating a reflector.
+Maks and SCTs usually do not need to be collimated in the field. Collimating a Mak
+is more difficult than collimating a Newtonian reflector.
 
 ##### Accessories
 + Collimation Tools 
