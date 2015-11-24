@@ -241,8 +241,8 @@ Please consult the [Vendor Information][4] page.
 
 [1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
-[3]: (/bas-org/bas-org.github.io/wiki/Telescope-Terminology/) "Telescope Terminology"
-[4]: (/bas-org/bas-org.github.io/wiki/Vendor-Information/) "Vendor Information"
+[3]: (https://github.com/bas-org/bas-org.github.io/wiki/Telescope-Terminology) "Telescope Terminology"
+[4]: (https://github.com/bas-org/bas-org.github.io/wiki/Vendor-Information) "Vendor Information"
 [5]: http://www.cloudynights.com/topic/480569-114mm-bird-jones-due-diligence/ "CN Thread on Bird-Jones reflectors"
 [6]: http://www.cloudynights.com/topic/370030-collimate-jones-bird-advice-needed/ "CN Thread on collimating a Bird-Jones reflector"
 [7]: http://www.garyseronik.com/?q=node/169 "Gary Seronik, Beginner's Guide to Collimation"
