@@ -3,8 +3,12 @@
     ** [ Draft pending completion ] **
 
 This is a concise introduction to telescope terminology. It is neither
-comprehensive nor complete. The intent is to provide a quick run-through
-of commonly used telescope terms.
+comprehensive nor complete. Depth of detail has been sacrificed to maintain
+brevity and coverage; where needed, other articles will (eventually) provide
+more detail.
+
+The intent of this article is to provide a quick run-through of commonly used
+telescope terms.
 
 ### Telescopes
 A telescope collects light from a distant source, and focusses it into an
@@ -214,6 +218,8 @@ is that you don't need to buy a separate set of encoders and a hand controller -
 you can instead repurpose your smartphone to do much the same job.
 
 ##### Equatorial Platforms
+Equatorial Platforms were invented as a means of providing [Dobs with Equatorial
+Tracking][10]. The page linked to has further details.
 
 ##### Comparison
 
@@ -241,15 +247,16 @@ you can instead repurpose your smartphone to do much the same job.
 - What else?
 
 ### References
-1. [Philip Harrington, "Star Ware"][1]
-2. [Starizona on Refractors][2]
-3. [Wikipedia on Reflectors][3]
-4. [Wikipedia on Catadioptrics][4]
-5. [Wikipedia on Dobsonian Telescopes][5]
-6. [Post from BAS discussion on buying telescopes][6]
-7. [Chuck Hawks, Simple Formulas for the Telescope Owner][7]
-8. [Orion IntelliScope Dobsonians][8]
-9. [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
+1.  [Philip Harrington, "Star Ware"][1]
+2.  [Starizona on Refractors][2]
+3.  [Wikipedia on Reflectors][3]
+4.  [Wikipedia on Catadioptrics][4]
+5.  [Wikipedia on Dobsonian Telescopes][5]
+6.  [Post from BAS discussion on buying telescopes][6]
+7.  [Chuck Hawks, Simple Formulas for the Telescope Owner][7]
+8.  [Orion IntelliScope Dobsonians][8]
+9.  [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
+10. [Sawdust Factory: Equatorial Platforms][10]
 
 [1]:    http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]:    https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
@@ -260,3 +267,4 @@ you can instead repurpose your smartphone to do much the same job.
 [7]:    http://www.chuckhawks.com/telescope_formulas.htm "Chuck Hawks, Simple Formulas for the Telescope Owner"
 [8]:    http://www.telescope.com/Telescopes/Dobsonian-Telescopes/IntelliScope-Dobsonians/pc/1/c/12/27.uts "Orion IntelliScope Dobsonians"
 [9]:    http://lavadip.com/skeye/ "Harshad RJ, SkEye - Advanced Planetarium for Android"
+[10]:   http://sawdustfactory.nfshost.com/eq%20platform/ "Sawdust Factory - Equatorial Platforms"
