@@ -70,6 +70,7 @@ binoculars. Why binoculars?
 
 + Binoculars are a useful astronomical instrument in their own right. Most
   experienced amateurs usually have a pair of binoculars, and with good reason.
+  See [Rony de Laet's page][11] for examples of what is possible with binoculars.
 + Binoculars are relatively inexpensive as compared to a telescope.
 + Binoculars are multipurpose. Should you decide that amateur astronomy is
   not for you, chances are that you will still not regret your binocular
@@ -255,7 +256,8 @@ Please consult the [Vendor Information][4] page.
 
 #### I already have a scope that you said not to buy!
 No harm done. If you are satisfied with your purchase, and are able to use it
-well, skip this section. If not, read on.
+well, skip this section. If not, read on - it might be possible to salvage
+the situation.
 
 + *I bought/was gifted a small (50mm/60mm) refractor by a well intentioned
    friend/relative. It shakes like crazy and I can't seem to find anything
@@ -275,12 +277,16 @@ well, skip this section. If not, read on.
    glass. This is usually the case with Toy-Store scopes. They are usually a bad
    deal.
 
-+ *I bought/was gifted a Jones-Bird reflector (C\*tron AstroBlaster 114, etc.)*
-  The primary complaint with a low-end Jones-Bird is usually that the images are
-  "soft", and it is impossible to bring the instrument to sharp focus. This could
-  be caused by either of two reasons:
++ *I bought/was gifted a low-end Jones-Bird reflector that doesn't work well*
 
-  - The instrument is difficult to collimate (and is out of collimation), or,
+  The most popular Jones-Bird reflector in this location seems to be the Celestron
+  AstroMaster 114.
+
+  The primary complaint with a low-end Jones-Bird is usually that the images are
+  "soft", and it is impossible to bring the instrument to focus. This could be
+  caused by either of two reasons:
+
+  - The instrument is out of collimation (and is difficult to collimate), or,
 
   - It refuses to come to focus, regardless of the state of its collimation.
     This usually happens because of a badly positioned corrector, or a bad
@@ -289,6 +295,8 @@ well, skip this section. If not, read on.
   Another complaint could be that the image is just a blob, throughout the range
   of focuser. For instance, the moon remains a white blob, and it is impossible
   to resolve any details - even craters - on its surface.
+
+  Some background is available in [Reference 6][6].
 
   To troubleshoot:
 
