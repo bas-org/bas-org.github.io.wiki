@@ -35,28 +35,24 @@ For one, what you see at the eyepiece will *not* be anything like the colourful
 photographs you see taken from the Hubble Space Telescope. In fact, most of what
 you see at the eyepiece will be images in varying shades of grey. This isn't
 really the telescope's fault; the human eye cannot perceive colour in very dim
-images. Cameras can, however - but that's the subject of another discussion. [This
-site](http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html) gives
-a good idea of what to expect at the eyepiece of a telescope.
+images. Cameras can, however - but that's the subject of another discussion. 
 
 For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
 smaller than a single whole piece of black pepper.
 
-Enough with the negativity. What *can* you see through a telescope? The best way
-of answering this question for yourself is to attend a star party. In addition,
-one could check out Michael Vlasov's [What You Can See With Different
-Telescopes][9], and Joe Roberts' [Simulated Telescope Planet Images][10].
+So what *can* you see through a telescope? [This site](http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html)
+gives a good idea of what to expect at the eyepiece.
 
-A word of caution: the sketches in the links above show you views that *can* be
+A word of caution: the sketches in the link above show you views that *can* be
 achieved with a telescope. The views are real, other people besides the original
-sketcher(s) have seen them, /and/ documented them.  Please do keep in mind that
-it takes a lot of practice to actually achieve these views.
+sketcher(s) have seen them, /and/ documented them. However, please do keep in
+mind that it takes a lot of practice to actually achieve these views.
 
 Inspired by the sketches, you might take your newly-acquired scope to your
 rooftop and hunt for say, Andromeda. In all probability, you will see just a
 grey blob. Many factors affect the view in your telescope - some, like the
-equipment, and its care, are in our control. Others, like the location (or the
+equipment, and its care, are in our control. Others, like dark skies (or the
 lack thereof), or the weather, are not entirely so.
 
 **Please try and look through a telescope or two, to appreciate what you're
@@ -102,15 +98,15 @@ in which case you *probably* do not need to buy anything more.
 #### To Ponder Before Buying
 
 ##### Disclaimers
-The prices mentioned below are current as on the time of writing (Nov 2015).
++ The prices mentioned below are current as on the time of writing (Nov 2015).
 
-The prices mentioned below are necessarily approximate, and are meant to give
-the reader a **rough** idea of the cost. Please contact your vendor for
-up-to-date and accurate pricing information.
++ The prices mentioned below are necessarily approximate, and are meant to give
+  the reader a **rough** idea of the cost. Please contact your vendor for
+  up-to-date and accurate pricing information.
 
-The ultimate buying decision is that of the buyer. Please do not take the
-recommendations below at face value - instead, use them (and this guide) as an
-aid to do your homework before arriving at a buying decision.
++ The ultimate buying decision is that of the buyer. Please do not take the
+  recommendations below at face value - instead, use them (and this guide) as an
+  aid to do your homework before arriving at a buying decision.
 
 ##### Budget
 If budget is your limiting consideration, then the buckets of your interest are
@@ -254,7 +250,7 @@ Please consult the [Vendor Information][4] page.
   Freshly-unpacked Refractors and Catadioptrics should **not** need collimation.
   The best thing to do in such a case is to return the scope.
 
-#### I already have a scope that you said not to buy!
+#### I already have a scope from the "avoid" list
 No harm done. If you are satisfied with your purchase, and are able to use it
 well, skip this section. If not, read on - it might be possible to salvage
 the situation.
