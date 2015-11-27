@@ -138,10 +138,11 @@ around Rs. 23000.
 
 + The ideal starter scope according to many is a 6" Dob. This is indeed a good
   recommendation. Before you go ahead and buy a Dob, please try and see one for
-  yourself. A person of typical build should have no trouble in carrying a 6" Dob, in
-  two pieces at the most. However, you should verify that this will indeed work
-  for you before investing in a Dob. If portability is your overarching concern,
-  you might want to consider a small (5" or thereabouts) Mak or SCT.
+  yourself. A person of typical build should have no trouble in carrying a 6"
+  Dob, in two pieces at the most. However, you should verify that this will
+  indeed work for you before investing in a Dob. If portability is your
+  overarching concern, you might want to consider a small (5" or thereabouts)
+  Mak or SCT.
 
 + "Starter" mounts are usually underprovisioned. Buying a well-provisioned mount
   will let you buy a second (bigger) telescope in the future without having to buy
@@ -151,7 +152,8 @@ around Rs. 23000.
 
 + GoTo mounts are capable of providing *some* of the conveniences of an
   equatorial mount, without weighing as much. Most of them work with reasonable
-  accuracy after being aligned.
+  accuracy after being aligned. Note that GoTo mounts need power, either in the
+  form of batteries, or AC. Some will *not* work at all without power.
 
 ##### Use/Interest
 All telescopes do not perform equally well on all kinds of targets. Broadly, one
@@ -175,13 +177,13 @@ Reflectors need to be collimated fairly often. Collimation is a simple
 procedure, however, and is nothing to be afraid of. A badly collimated reflector
 will perform badly.
 
-Short-tube reflectors with spherical mirrors and a built-in Barlow (the
-Bird-Jones or Jones-Bird design) are difficult to collimate. You can recognize
-them by comparing the stated focal length of the telescope to the physical
-length of its tube. If the tube length is a *lot* lesser than the focal length,
-the scope is a Jones-Bird. **Note:** There is nothing inherently wrong with the
-Jones-Bird design; it is just that most low-end scopes using this design are
-badly done. See References [5][5] and [6][6] for more details.
+Short-tube reflectors with spherical mirrors and a corrector (Barlow) built into
+the focuser (the Bird-Jones or Jones-Bird design) are difficult to collimate.
+You can recognize them by comparing the stated focal length of the telescope to
+the physical length of its tube. If the tube length is a *lot* lesser than the
+focal length, the scope is a Jones-Bird. **Note:** There is nothing inherently
+wrong with the Jones-Bird design; it is just that most low-end scopes using this
+design are badly done. See References [5][5] and [6][6] for more details.
 
 Maks and SCTs usually do not need to be collimated in the field. Collimating a Mak
 is more difficult than collimating a Newtonian reflector.
@@ -206,10 +208,15 @@ is more difficult than collimating a Newtonian reflector.
   detailed elsewhere.
 
 ##### Avoid
-+ Buying "Department-Store" telescopes which are marketed solely on the basis of
-  their magnification.
-+ Trusting reviews that do not explain why (or why not) a telescope is "good".
++ Buying "Toy-Store" telescopes which are marketed solely on the basis of
+  their magnification. In other literature, these are also known as
+  "Department-Store Telescopes". 
+
++ Trusting reviews that do not explain why (or why not) a telescope is "good" or otherwise.
+
 + Telescopes with a focuser barrel size other than 1.25" or 2".
+  0.965" Eyepieces are hard to come by.
+
 + 45-degree diagonals. They're good for terrestrial viewing, but are uncomfortable
   for astronomy.
 
@@ -246,9 +253,75 @@ Please consult the [Vendor Information][4] page.
   Freshly-unpacked Refractors and Catadioptrics should **not** need collimation.
   The best thing to do in such a case is to return the scope.
 
-#### I already bought a scope!
-+ Small (50mm/60mm) refractors
-+ Jones-Bird Reflectors
+#### I already have a scope that you said not to buy!
+No harm done. If you are satisfied with your purchase, and are able to use it
+well, skip this section. If not, read on.
+
++ *I bought/was gifted a small (50mm/60mm) refractor by a well intentioned
+   friend/relative. It shakes like crazy and I can't seem to find anything
+   in the sky apart from the moon*. 
+
+   **Don't throw it away!**. Not just yet, anyway. Small (and cheap) refractors,
+   as mentioned earlier, are *usually* not a bad deal, except for the mount.
+   This is especially true of the lower-end Celestrons and the like. Typically,
+   the tripod/mount that these telescopes come with are light and flimsy. In some
+   cases, it is possible to make the tripod/mount more stable by counterweighting
+   the tripod. It is also possible to make use of pieces of teflon sheeting to
+   smoothen the motion of the mount head.
+
+   **If** your refractor shows interesting colours of the rainbow on the moon,
+   and you're not really able to see the moon except as blob (albeit a blob with
+   *some* features) then the optics are *probably* made of plastic, or low grade
+   glass. This is usually the case with Toy-Store scopes. They are usually a bad
+   deal.
+
++ *I bought/was gifted a Jones-Bird reflector (C\*tron AstroBlaster 114, etc.)*
+  The primary complaint with a low-end Jones-Bird is usually that the images are
+  "soft", and it is impossible to bring the instrument to sharp focus. This could
+  be caused by either of two reasons:
+
+  - The instrument is difficult to collimate (and is out of collimation), or,
+
+  - It refuses to come to focus, regardless of the state of its collimation.
+    This usually happens because of a badly positioned corrector, or a bad
+    corrector.
+
+  Another complaint could be that the image is just a blob, throughout the range
+  of focuser. For instance, the moon remains a white blob, and it is impossible
+  to resolve any details - even craters - on its surface.
+
+  To troubleshoot:
+
+  1. Check that it is possible to unscrew (or otherwise remove) either the
+     corrector alone, *or* the focuser along with the corrector from the OTA.
+
+     Sometimes the corrector is secured by it being glued in place. This *could*
+     make it impossible to remove the focuser/corrector without risk of damaging
+     either.
+
+     If this is the case, the best thing you can do is to try and collimate the
+     scope with the corrector in place. This, as we have already seen, is fairly
+     difficult to do. You might want to try using a laser collimator if you can
+     get hold of one.
+
+  2. If it is possible to remove the corrector, please try and remember if you
+     removed the focuser/corrector at any time in the past. If you did so, and
+     inadvertently reversed the corrector, the telescope will not come to focus.
+
+  3. Remove the corrector. Check the state of the telescope's collimation.
+     If it is out of collimation, try and collimate it. See either [Star Ware][1]
+     or Gary Seronik's [Beginner's Guide to Collimation][7] for simple collimation
+     instructions.
+
+  4. Replace the corrector, and see if you can now achieve focus. If not, try
+     reversing the corrector and check again. If this works, you are good to go.
+     If it is not possible to reverse the corrector, then your best bet is to
+     return the telescope to the seller.
+
+  5. If, after performing all of the above steps, the views in your Jones-Bird
+     are no better than before, then you should return the telescope.
+
+If you still have questions, please feel free to post on the BAS Google Group.
 
 ### References
 1.  [Philip Harrington, Star Ware (4th Ed).][1]
@@ -256,7 +329,7 @@ Please consult the [Vendor Information][4] page.
 3.  [Telescope Terminology][3]
 4.  [Vendor Information][4]
 5.  [CN Thread on Bird-Jones Reflectors][5]
-6.  [CN Thread on collimating a Bird-Jones Reflector][6]
+6.  [CN Thread comment on collimating a Bird-Jones Reflector][6]
 7.  [Gary Seronik, "Beginner's Guide to Collimation"][7]
 8.  [Gary Seronik, "Centre-Dotting Your Scope's Primary Mirror"][8]
 9.  [Michael Vlasov, "What Can You See With Different Scopes"][9]
@@ -268,7 +341,7 @@ Please consult the [Vendor Information][4] page.
 [3]: https://github.com/bas-org/bas-org.github.io/wiki/Telescope-Terminology "Telescope Terminology"
 [4]: https://github.com/bas-org/bas-org.github.io/wiki/Vendor-Information "Vendor Information"
 [5]: http://www.cloudynights.com/topic/480569-114mm-bird-jones-due-diligence/ "CN Thread on Bird-Jones reflectors"
-[6]: http://www.cloudynights.com/topic/370030-collimate-jones-bird-advice-needed/ "CN Thread on collimating a Bird-Jones reflector"
+[6]: http://www.cloudynights.com/topic/370030-collimate-jones-bird-advice-needed/?p=4736597 "CN Thread on collimating a Bird-Jones reflector"
 [7]: http://www.garyseronik.com/?q=node/169 "Gary Seronik, Beginner's Guide to Collimation"
 [8]: http://www.garyseronik.com/?q=node/168 "Gary Seronik, Centre-Dotting Your Scope's Primary Mirror"
 [9]: http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html "Michael Vlasov, What Can You See With Different Scopes"
