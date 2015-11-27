@@ -1,8 +1,6 @@
 ## Opinionated Guide to Buying Telescopes
 Karthik Subramanian, karthik !remove spaces! 301176 !+! bas !AT! gmail !DOT! com
 
-    ** [ Draft under review  ] **
-
 The objective of this article is to provide the **first-time telescope buyer** with
 the *minimum information needed to ask the right questions* before investing in
 a telescope.
