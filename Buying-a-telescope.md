@@ -41,8 +41,8 @@ For another, your telescope will likely *not* show you the massive images of the
 planets that you're used to seeing in photographs. Jupiter will probably appear
 smaller than a single whole piece of black pepper.
 
-So what *can* you see through a telescope? [This site](http://www.deepskywatch.com/Articles/what-can-i-see-through-telescope.html)
-gives a good idea of what to expect at the eyepiece.
+So what *can* you see through a telescope? [This site][9] gives a good idea of
+what to expect at the eyepiece.
 
 A word of caution: the sketches in the link above show you views that *can* be
 achieved with a telescope. The views are real, other people besides the original
@@ -76,7 +76,7 @@ binoculars. Why binoculars?
 
 ### Buying a Telescope
 It is usually a good idea to get familiar with some telescope terms, and what
-they mean, before buying a telescope. The [Telescope Terminology](/bas-org/bas-org.github.io/wiki/Telescope-Terminology/) page should
+they mean, before buying a telescope. The [Telescope Terminology][3] page should
 help. The rest of this guide assumes that you are familiar with at least some
 telescope terminology.
 
@@ -112,7 +112,7 @@ in which case you *probably* do not need to buy anything more.
 If budget is your limiting consideration, then the buckets of your interest are
 roughly Rs. 13K, and Rs. 23K. If your budget is smaller than Rs. 13K, *and* you
 do not already possess a pair of binoculars, you are encouraged to read the
-[binocular page][3].
+[binocular page][2].
 
 A budget of around Rs. 13000  will fetch you a 70mm Equatorially mounted
 refractor. In the same bucket, you might be able to find a 70mm Alt-Az
@@ -249,6 +249,10 @@ Please consult the [Vendor Information][4] page.
 
   Freshly-unpacked Refractors and Catadioptrics should **not** need collimation.
   The best thing to do in such a case is to return the scope.
+
++ If you bought a reflector, and the primary mirror is not centre-dotted, then
+  you might want to do this. Centre-dotted mirrors are easier to collimate than
+  the ones without. A good reference for centre-dotting is [8][8].
 
 #### I already have a scope from the "avoid" list
 No harm done. If you are satisfied with your purchase, and are able to use it
