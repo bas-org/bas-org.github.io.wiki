@@ -270,8 +270,8 @@ the situation.
    smoothen the motion of the mount head.
 
    **If** your refractor shows interesting colours of the rainbow on the moon,
-   and you're not really able to see the moon except as blob (albeit a blob with
-   *some* features) then the optics are *probably* made of plastic, or low grade
+   and you're not really able to see the moon except as a blob (albeit a blob with
+   *some* features) then the optics are probably made of plastic, or low grade
    glass. This is usually the case with Toy-Store scopes. They are usually a bad
    deal.
 
@@ -290,8 +290,8 @@ the situation.
     This usually happens because of a badly positioned corrector, or a bad
     corrector.
 
-  Another complaint could be that the image is just a blob, throughout the range
-  of focuser. For instance, the moon remains a white blob, and it is impossible
+  Another complaint could be that the image is blurry throughout the range of
+  the focuser. For instance, the moon remains a white blob, and it is impossible
   to resolve any details - even craters - on its surface.
 
   Some background is available in [Reference 6][6].
