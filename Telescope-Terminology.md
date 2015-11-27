@@ -15,17 +15,17 @@ done by using a system of mirrors, lenses, or both.
 There are broadly three kinds of telescopes - reflectors, refractors, and
 catadioptrics.
 
-**[Refractors][3]** use a system of lenses to focus an image onto the eyepiece.
+**[Refractors][2]** use a system of lenses to focus an image onto the eyepiece.
 Inexpensive **achromatic refractors** suffer from chromatic aberration (CA). 
 There are also **apochromatic refractors** that do not have CA. Needless to say,
 the lack of chromatic aberration comes at a price.
 
-**[(Newtonian) Reflectors][4]** use two mirrors to focus light onto the
+**[(Newtonian) Reflectors][3]** use two mirrors to focus light onto the
 eyepiece.  The bigger mirror, called the *primary* can either be parabolic or
-spherical in shape. A [Dob][6], short for Dobson(ian) Telescope, is a popular
+spherical in shape. A [Dob][5], short for Dobson(ian) Telescope, is a popular
 kind of Newtonian Reflector.
 
-**[Catadioptrics][5]** use a system of both mirrors and lenses. They have a
+**[Catadioptrics][4]** use a system of both mirrors and lenses. They have a
 spherical mirror and a corrector for the spherical mirror. They are usually
 smaller than comparable Reflectors or Refractors. Maksutov-Cassegrains (Maks or
 MCTs), and Schmidt-Cassegrains (SCTs) are two popular kinds of catadioptrics.
@@ -67,7 +67,7 @@ important.
 #### Comparison
 **Achromatic Refractors** are (relatively) inexpensive. They also suffer from
 chromatic aberration. At least one BAS member [has put a 70mm achromat to
-excellent use][7], and recommends it as a first scope.
+excellent use][6], and recommends it as a first scope.
 
 **Apochromatic Refractors** are expensive, and are not really beginner telescopes.
 That said, there's nothing that should prevent you from buying one if you can
@@ -160,14 +160,58 @@ Equatorial mounts *do not suffer from field rotation*.
 The process of aligning the RA axis to point at the NCP is called **polar
 alignment**.
 
-TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
+The most common kinds of equatorial mounts are **German Equatorial Mounts** (GEMs)
+and **Fork Mounts**. 
+
+A GEM has the RA and Dec axes in a T-shape. The stem of the T is positioned at
+right-angles to the local latitude, and the telescope is mounted at one end of
+the "top bar" of the T. The other end is typically counterweighted to balance
+the weight of the telescope, and hence reduce stress on the RA bearing.
+
+Fork mounts have the telescope mounted in a U-shaped "stirrup". This provides
+motion in the Dec axis. The bottom end of the U is mounted on the RA bearing.
+
+It is possible to couple motors to either the RA bearing, or both the RA and Dec
+bearings, to provide motorized slewing and/or tracking. For tracking purposes, a
+single motor coupled to the RA bearing is sufficient. Power for the motors can
+either come from a mains socket and adapter, or from a battery pack.
+
+Usually, a motor kit is sold as an upgrade option for most equatorial mounts.
 
 ##### GoTo Mounts
+Motorized mounts that come with a database of heavenly objects are called GoTo
+mounts. Selecting the object of interest through the mount's interface
+(typically a keypad integrated with the hand controller) will result in the
+mount automatically slewing to the target.
+
+Some GoTo mounts (but not all) also provide tracking.
+
+Most low-end GoTo mounts are motorized Alt-Az mounts - they suffer from field
+rotation.
+
+All GoTo mounts need power. Some do not work *at all* without power, and do not
+permit manual slewing.
+
+##### Setting Circles
 
 ##### Push-To
-- SkEye
-- Orion XT?i
-- What else?
+In contrast to a GoTo mount, a Push-To device (usually an add-on to an existing
+mount) does *not* automatically slew to the target; instead, it provides the
+user feedback as to where the telescope is currently pointing. On being provided
+with a target, a Push-To device provides realtime directions to arrive at the
+target, and also confirms the same.
+
+In other words, a Push-To is a **Digital Setting Circle** (DSC), along with a
+database of heavenly objects.
+
+The [Orion IntelliScope][8] series of telescopes come with a Push-To hand
+controller.
+
+In addition, there are apps for smartphones like [SkEye][9], which transform
+the phone into either a (virtual) electronic finder, a (virtual) DSC, or both.
+The author of SkEye is none other than BAS's Harshad RJ. The advantage of SkEye
+is that you don't need to buy a separate set of encoders and a hand controller -
+you can instead repurpose your smartphone to do much the same job.
 
 ##### Equatorial Platforms
 
@@ -196,12 +240,23 @@ TODO: GEMs, counterweights, Fork Mounts (and equatorial wedges).
 - Eyepiece Filters
 - What else?
 
+### References
+1. [Philip Harrington, "Star Ware"][1]
+2. [Starizona on Refractors][2]
+3. [Wikipedia on Reflectors][3]
+4. [Wikipedia on Catadioptrics][4]
+5. [Wikipedia on Dobsonian Telescopes][5]
+6. [Post from BAS discussion on buying telescopes][6]
+7. [Chuck Hawks, Simple Formulas for the Telescope Owner][7]
+8. [Orion IntelliScope Dobsonians][8]
+9. [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
 
-[1]: http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
-[2]: http://bas-org.github.io/article/2015/11/12/beginning-with-binoculars/ "Beginning with Binoculars"
-[3]: https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
-[4]: https://en.wikipedia.org/wiki/Newtonian_telescope "Wikipedia on Reflectors"
-[5]: https://en.wikipedia.org/wiki/Catadioptric_system "Wikipedia on Catadioptrics"
-[6]: https://en.wikipedia.org/wiki/Dobsonian_telescope "Wikipedia on Dobsonian Telescopes"
-[7]: https://groups.google.com/d/msg/b-a-s/4W_q6baxeB0/ejz_sD2pCQAJ "Post from BAS discussion on buying telescopes"
-[8]: http://www.chuckhawks.com/telescope_formulas.htm "Chuck Hawks, Simple Formulas for the Telescope Owner"
+[1]:    http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
+[2]:    https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
+[3]:    https://en.wikipedia.org/wiki/Newtonian_telescope "Wikipedia on Reflectors"
+[4]:    https://en.wikipedia.org/wiki/Catadioptric_system "Wikipedia on Catadioptrics"
+[5]:    https://en.wikipedia.org/wiki/Dobsonian_telescope "Wikipedia on Dobsonian Telescopes"
+[6]:    https://groups.google.com/d/msg/b-a-s/4W_q6baxeB0/ejz_sD2pCQAJ "Post from BAS discussion on buying telescopes"
+[7]:    http://www.chuckhawks.com/telescope_formulas.htm "Chuck Hawks, Simple Formulas for the Telescope Owner"
+[8]:    http://www.telescope.com/Telescopes/Dobsonian-Telescopes/IntelliScope-Dobsonians/pc/1/c/12/27.uts "Orion IntelliScope Dobsonians"
+[9]:    http://lavadip.com/skeye/ "Harshad RJ, SkEye - Advanced Planetarium for Android"
