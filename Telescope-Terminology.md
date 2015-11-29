@@ -2,13 +2,14 @@
 
     ** [ Draft pending completion ] **
 
-This is a concise introduction to telescope terminology. It is neither
-comprehensive nor complete. Depth of detail has been sacrificed to maintain
-brevity and coverage; where needed, other articles will (eventually) provide
-more detail.
+This is a **concise** introduction to **telescope terminology**. 
+
+It is neither comprehensive nor complete. Depth of detail has been sacrificed
+to maintain coverage and brevity. Links to sources providing more detail have
+been provided wherever needed.
 
 The intent of this article is to provide a quick run-through of commonly used
-telescope terms.
+telescope terms for beginning amateur astronomers.
 
 ### Telescopes
 A telescope collects light from a distant source, and focusses it into an
@@ -196,8 +197,6 @@ rotation.
 All GoTo mounts need power. Some do not work *at all* without power, and do not
 permit manual slewing.
 
-##### Setting Circles
-
 ##### Push-To
 In contrast to a GoTo mount, a Push-To device (usually an add-on to an existing
 mount) does *not* automatically slew to the target; instead, it provides the
@@ -205,33 +204,140 @@ user feedback as to where the telescope is currently pointing. On being provided
 with a target, a Push-To device provides realtime directions to arrive at the
 target, and also confirms the same.
 
-In other words, a Push-To is a **Digital Setting Circle** (DSC), along with a
-database of heavenly objects.
+In other words, a Push-To device acts as a **Digital Setting Circle** (DSC),
+along with a database of heavenly objects.
 
-The [Orion IntelliScope][8] series of telescopes come with a Push-To hand
+The [Orion IntelliScope][8] series of telescopes (for example) come with
+built-in encoders to keep track of the telescope's position, and a push-to hand
 controller.
 
 In addition, there are apps for smartphones like [SkEye][9], which transform
-the phone into either a (virtual) electronic finder, a (virtual) DSC, or both.
+the phone into a [(virtual) DSC](http://lavadip.com/skeye/media/skeye_user_manual.html#cid7). 
 The author of SkEye is none other than BAS's Harshad RJ. The advantage of SkEye
 is that you don't need to buy a separate set of encoders and a hand controller -
-you can instead repurpose your smartphone to do much the same job.
+you can instead repurpose your smartphone to do much the same job. This happens
+at the cost of *some* accuracy; but (IMHO) this is outweighed by the benefits.
+
+There are also off-the-shelf Digital Setting Circles like the Argo Navis, Nexus
+DSC, or the Sky Commander. These kits (usually) come with optical or magnetic
+encoders, and are pretty accurate. They come at a price too.
 
 ##### Equatorial Platforms
 Equatorial Platforms were invented as a means of providing [Dobs with Equatorial
 Tracking][10]. The page linked to has further details.
 
-##### Comparison
-
 #### Eyepieces
+Primary (and associated) optics apart, the part of the telescope that makes the
+most difference to image quality is the **Eyepiece**. An eyepiece is specified
+by its **type**, **focal length**, **field of view**, and **barrel size**.
 
-#### Finderscopes
-- Achromatic finders
-- Red-Dot finders
-- Telrads
-- RACI finders
+The focal length of the eyepiece determines the magnification that it delivers.
+A wide field of view is also nice to have.
+
+The most common (and economical) eyepiece type is the **Ploessl** eyepiece.
+
+TBD: more meat in this section. Orthoscopics, Kellners, etc.?
+
+The barrel size of an eyepiece is typically 1.25" or 2". Older telescopes used
+to accept 0.965" eyepieces; these are not as common. That said, as recently as a
+few years ago, some small refractors - notably the Celestron Powerseeker 50mm -
+still came with 0.965" eyepieces.
+
+[This page][11] has more information on eyepieces.
+
+
+#### Focusers
+The precise distance from the primary optics at which the eyepiece attains focus
+depends upon a few things - among which is the focal length of the eyepiece
+itself, (as well as the eye of the observer). Since one typically has eyepieces
+of varying focal lengths, telescope OTAs usually come with a mechanism called a
+**focuser** that helps one vary the position of the eyepiece slowly, smoothly,
+and in small increments (or decrements) of distance. 
+
+Small telescopes tend to come with 1.25" focusers. Some refractors, and big Dobs
+come with 2" focusers. It is possible to use 1.25" eyepieces in 2" focusers with
+the help of an adaptor.
+
+SCTs and Maks usually have an integrated focuser, which is controlled by a knob
+on the back.
+
+The most common kind of focuser is a **rack-and-pinion focuser** - the same kind
+that used to focus common school-laboratory microscopes.
+
+If finer control is desired, there are **Crayford Focusers**, which work off
+a different mechanism than a rack-and-pinion.
+
 
 #### Diagonals
+Newtonian reflectors have their eyepieces at right angles to the main OTA.
+Reflectors and Catadioptrics do not, by design. Having the eyepiece at the
+rear end of the OTA is not a very desirable thing, since it makes looking
+through it (literally) a pain in the neck.
+
+The solution is to use a **star diagonal** - a prism or a mirror arrangement
+which attaches to the eyepiece end of the OTA, and lets one mount the eyepiece
+at right-angles to the OTA. This makes for a more comfortable viewing
+arrangement.
+
+The diagonal also has the effect of increasing the effective focal length
+of the OTA by a little (since it extends the light path).
+
+Diagonals *usually* result in images flipped L-R. Some diagonals correct
+for this, (and also for image inversion), and deliver L-R and up-down
+correct images.
+
+#### Finderscopes
+In order to view an object through a telescope, the telescope must first be
+aimed at the object. The narrow field of view of a telescope makes this a
+difficult proposition - except perhaps in a few wide-field scopes (but let's
+ignore them for now).
+
+To make it easier to aim a telescope, we use a smaller, wide-field refractor
+called a **finder scope**. The finder is usually mounted on the main OTA, and
+aligned with it so that both share the same view. The idea is to see through the
+finder, and use this view to aim the telescope.
+
+Most finders have a fixed magnification. A few allow for the use of eyepieces
+and have a small (usually helical) focuser. They are fairly uncommon, however.
+
++ Achromatic Finders
+  This is the most common kind of finder scope. It is more or less a small
+  refractor with a fixed magnification. Most small telescopes come with a 6x26
+  (6x magnification, 26mm objective lens) or similar finder. 
+  
+  Most amateurs seem to gravitate to finders with a bigger aperture, like 9x50
+  finders. One reason for this preference is that these finders offer similar
+  fields of view to binoculars, and hence offer similar (and familiar) views.
+
+  Most achromatic finders also display inverted images, similar to refractors.
+
++ [RA]CI Finders
+  Some finders offer a right-angle eyepiece, so that it is not very difficult
+  to move from the finder to the eyepiece, and vice-versa. These are called
+  Right-Angle (RA) finders.
+
+  Other finders correct for the L-R image flip, as well as the inverted image.
+  These are Correct-Image (CI) finders. Again, some like CI finders for the
+  similarity of their views with binoculars. 
+
+  Finders that have a right-angle eyepiece and deliver a correct image are
+  called RACI finders.
+
++ Unity Finders (Telrads and the like)
+  When using a finder in conjunction with a star chart, it can be useful to
+  *not* have any magnification, but instead have a feel for the angular distance
+  between the objects in the field of view. 
+
+  The **Telrad** and other "Unity Finders" do exactly this. They do not magnify
+  the view, but instead *superimpose* a pattern - usually three concentric red
+  circles, each 4 degrees, 2 degrees, and 0.5 degrees in diameter on the
+  unmagnified field. This can be very useful under dark skies.
+
++ Red-Dot Finders
+  Red-dot finders superimpose a red dot on the unmagnified field.
+
+Magnifying finders and unity finders each have their own uses; some observers
+seem to want the best of both worlds, and use a combination of both.
 
 ### Optional Accessories
 - Barlows 
@@ -241,10 +347,7 @@ Tracking][10]. The page linked to has further details.
 - Cleaning Tools
 - Observing Chairs
 - Solar Filters (mention solar telescopes here)
-
-#### "Advanced" Accessories
 - Eyepiece Filters
-- What else?
 
 ### References
 1.  [Philip Harrington, "Star Ware"][1]
@@ -257,6 +360,7 @@ Tracking][10]. The page linked to has further details.
 8.  [Orion IntelliScope Dobsonians][8]
 9.  [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
 10. [Sawdust Factory: Equatorial Platforms][10]
+11. [Roper & Waldee: Beginner's Basics (section on Eyepieces)][11]
 
 [1]:    http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]:    https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
@@ -268,3 +372,4 @@ Tracking][10]. The page linked to has further details.
 [8]:    http://www.telescope.com/Telescopes/Dobsonian-Telescopes/IntelliScope-Dobsonians/pc/1/c/12/27.uts "Orion IntelliScope Dobsonians"
 [9]:    http://lavadip.com/skeye/ "Harshad RJ, SkEye - Advanced Planetarium for Android"
 [10]:   http://sawdustfactory.nfshost.com/eq%20platform/ "Sawdust Factory - Equatorial Platforms"
+[11]:   http://freescruz.com/~4cygni/8-h-haggis/observing/beginners.htm#EYEPIECES "Roper & Waldee: Beginner's Basics (section on Eyepieces)" 
