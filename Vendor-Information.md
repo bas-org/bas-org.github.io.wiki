@@ -2,12 +2,15 @@
 
     ** [ Draft pending completion ] **
 
-### Telescope Vendors / Telescope Purchase Consultants
+### Astronomical Equipment
 + **Mr. Sathyakumar Sharma**
   Telescope Purchase Consultant for SkyWatcher & QHY
   http://sharma-astronomy.weebly.com
   Phone: +91 80956 26184 
   Email: skpsharma {at} gmail {dot} com
+
+  Sathya is a long-standing BAS member, and accomplished amateur astronomer
+  and astrophotographer.
 
 ### Optical Supplies
 
