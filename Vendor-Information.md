@@ -2,9 +2,12 @@
 
     ** [ Draft pending completion ] **
 
-### Telescope Vendors
-TBD: Talk to the folks on the list, and make sure that they are OK with having
-their contact info put up here.
+### Telescope Vendors / Telescope Purchase Consultants
++ **Mr. Sathyakumar Sharma**
+  Telescope Purchase Consultant for SkyWatcher & QHY
+  http://sharma-astronomy.weebly.com
+  Phone: +91 80956 26184 
+  Email: skpsharma {at} gmail {dot} com
 
 ### Optical Supplies
 
