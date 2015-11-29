@@ -300,8 +300,9 @@ finder, and use this view to aim the telescope.
 Most finders have a fixed magnification. A few allow for the use of eyepieces
 and have a small (usually helical) focuser. They are fairly uncommon, however.
 
-+ Achromatic Finders
-  This is the most common kind of finder scope. It is more or less a small
++ **Achromatic Finders**
+
+  These are the most common kind of finder scope. It is more or less a small
   refractor with a fixed magnification. Most small telescopes come with a 6x26
   (6x magnification, 26mm objective lens) or similar finder. 
   
@@ -311,7 +312,8 @@ and have a small (usually helical) focuser. They are fairly uncommon, however.
 
   Most achromatic finders also display inverted images, similar to refractors.
 
-+ [RA]CI Finders
++ **[RA]CI Finders**
+
   Some finders offer a right-angle eyepiece, so that it is not very difficult
   to move from the finder to the eyepiece, and vice-versa. These are called
   Right-Angle (RA) finders.
@@ -323,7 +325,8 @@ and have a small (usually helical) focuser. They are fairly uncommon, however.
   Finders that have a right-angle eyepiece and deliver a correct image are
   called RACI finders.
 
-+ Unity Finders (Telrads and the like)
++ **Unity Finders (Telrads and the like)**
+
   When using a finder in conjunction with a star chart, it can be useful to
   *not* have any magnification, but instead have a feel for the angular distance
   between the objects in the field of view. 
@@ -333,7 +336,8 @@ and have a small (usually helical) focuser. They are fairly uncommon, however.
   circles, each 4 degrees, 2 degrees, and 0.5 degrees in diameter on the
   unmagnified field. This can be very useful under dark skies.
 
-+ Red-Dot Finders
++ **Red-Dot Finders**
+
   Red-dot finders superimpose a red dot on the unmagnified field.
 
 Magnifying finders and unity finders each have their own uses; some observers
