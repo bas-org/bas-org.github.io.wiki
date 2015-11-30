@@ -2,6 +2,9 @@
 
     ** [ Draft pending completion ] **
 
+**Note:** *all contact information has been put up with consent of those
+concerned, except where the information is publicly available on the internet.*
+
 ### Astronomical Equipment
 + **Mr. Sathyakumar Sharma** - *Telescope Purchase Consultant for SkyWatcher & QHY in Bangalore*
 
