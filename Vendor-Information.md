@@ -21,4 +21,12 @@ Your friendly neighbourhood battery store should be able to sell you distilled
 water. As on the date of writing (Nov 2015), distilled water seems to retail at
 about Rs. 20 ~ Rs. 30 per litre.
 
-#### Isopropyl Alcohol and Related Substances
+#### Isopropyl Alcohol and Related Substances (for cleaning of Optics)
++ **Vasa Scientific Company**
+
+  - Krishna Building, Avenue Road, Opp. State Bank of Mysore
+
+  - No. 95/1, 11th Cross, 4th Main, Malleshwaram
+    (Opp. Mallige Apartments).
+
+  *Addresses gleaned from the internet; might be inaccurate*
