@@ -2,7 +2,7 @@
 
     ** [ Draft pending completion ] **
 
-**Note:** *all contact information has been put up with consent of those
+**Note:** *all contact information has been put up with the consent of those
 concerned, except where the information is publicly available on the internet.*
 
 ### Astronomical Equipment
