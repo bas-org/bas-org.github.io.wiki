@@ -16,6 +16,20 @@ concerned, except where the information is publicly available on the internet.*
 
   Sathya is a long-standing BAS member, and accomplished amateur astronomer and astrophotographer.
 
+### Observing Sites/Beginner's Observing Sessions
++ **Tilak DP**
+
+  Website: [http://norg.in/vyoma1/](http://norg.in/vyoma1)
+
+  Phone: +91 74069 99001
+
+  Email: tilakdp {at} nandanaorganics {dot} com
+ 
+  Among the other things Tilak does, he generously hosts BAS observing sessions
+  at his farm, around 100Km from Bangalore with dark skies. During the observing
+  season, Tilak also offers beginner's stargazing sessions with food and
+  accommodation at a nominal pricing.
+
 ### Optical Supplies
 
 ### Chemical Supplies (for cleaning)
