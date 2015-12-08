@@ -344,14 +344,38 @@ Magnifying finders and unity finders each have their own uses; some observers
 seem to want the best of both worlds, and use a combination of both.
 
 ### Optional Accessories
-- Barlows 
-- Dew Heaters
-- Polar Alignment Scopes
-- Collimation Tools
-- Cleaning Tools
-- Observing Chairs
-- Solar Filters (mention solar telescopes here)
-- Eyepiece Filters
++ **Barlow Lenses**
+
+  A Barlow Lens multiplies the magnification of an eyepiece. It is
+  inserted between the eyepiece and the focuser, and has a receptacle for
+  the eyepiece. Barlows typically provide 2x or 3x times the eyepiece's
+  magnification.
+
++ **Dew Shields & Dew Heaters**
+
+  In cold weather, exposed surfaces have moisture condense on them. Glass surfaces,
+  especially Refractor objectives and Mak corrector plates, are no exception. In
+  some cases, even Newtonian secondaries get dewed over. Solutions to avoid dew
+  include *Dew Shields* - basically a tube that extends beyond the objective.
+  Devices that electrically warm the air around the glass surface to keep it free
+  of dew are called *Dew Heaters*.
+  
+  For more on dew shields and dew heaters, please consult [this article][12].
+  It also links to plans for a DIY dew heater.
+
++ **Polar Alignment Scopes**
+
+  A Polar Alignment Scope comes with images of a few constellations
+  (typically Cassiopeia and Ursa Major in the Northern Hemisphere), and a small
+  circle for the Pole Star etched on a reticle. (The images are superimposed
+  on the objective). The idea is to insert the Polar Alignment Scope in the mount,
+  and move the mount head in the RA axis until the constellations match the etchings
+  on the reticle, and Polaris is centred in the scope.
+
++ Collimation Tools
+
++ Cleaning Tools
+
 
 ### References
 1.  [Philip Harrington, "Star Ware"][1]
@@ -365,6 +389,8 @@ seem to want the best of both worlds, and use a combination of both.
 9.  [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
 10. [Sawdust Factory: Equatorial Platforms][10]
 11. [Roper & Waldee: Beginner's Basics (section on Eyepieces)][11]
+12. [BAS article on Dew Shields and Dew Heaters][12]
+13. [BAS Group conversation on Collimation][13]
 
 [1]:    http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]:    https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
@@ -377,3 +403,5 @@ seem to want the best of both worlds, and use a combination of both.
 [9]:    http://lavadip.com/skeye/ "Harshad RJ, SkEye - Advanced Planetarium for Android"
 [10]:   http://sawdustfactory.nfshost.com/eq%20platform/ "Sawdust Factory - Equatorial Platforms"
 [11]:   http://freescruz.com/~4cygni/8-h-haggis/observing/beginners.htm#EYEPIECES "Roper & Waldee: Beginner's Basics (section on Eyepieces)" 
+[12]:   http://bas-org.github.io/article/2015/11/27/do-it-yourself-dew-heater/ "BAS Article on Dew Shields and Dew Heaters"
+[13]:   https://groups.google.com/forum/#!topic/b-a-s/p6lA91bE6I0 "BAS Google Group conversation on Collimation"
