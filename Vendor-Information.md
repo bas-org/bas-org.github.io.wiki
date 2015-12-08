@@ -1,7 +1,5 @@
 ## Vendor Information
 
-    ** [ Draft pending completion ] **
-
 **Note:** *all contact information has been put up with the consent of those
 concerned, except where the information is publicly available on the internet.*
 
@@ -21,7 +19,7 @@ concerned, except where the information is publicly available on the internet.*
 
   Website: [http://norg.in/vyoma1/](http://norg.in/vyoma1)
 
-  Phone: +91 74069 99001
+  Phone: +91 74069 99003
 
   Email: tilakdp {at} nandanaorganics {dot} com
  
