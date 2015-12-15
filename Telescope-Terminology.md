@@ -2,14 +2,19 @@
 
     ** [ Draft pending completion ] **
 
+    TBD:
+        1. Expand the Eyepiece section
+        2. Write up concluding remarks
+
 This is a **concise** introduction to **telescope terminology**. 
 
-It is neither comprehensive nor complete. Depth of detail has been sacrificed
-to maintain coverage and brevity. Links to sources providing more detail have
-been provided wherever needed.
+**It is neither comprehensive nor complete**. Coverage and depth of detail have
+been sacrificed in favour of brevity. Links to sources providing more detail
+have been provided as far as possible.
 
 The intent of this article is to provide a quick run-through of commonly used
-telescope terms for beginning amateur astronomers.
+telescope terms for beginning amateur astronomers. If you have the time, the
+author recommends Phil Harrington's [Star Ware][1].
 
 ### Telescopes
 A telescope collects light from a distant source, and focusses it into an
@@ -99,7 +104,24 @@ Typically, a "telescope" is just the optical tube, also referred to as the
 through the telescope, and a **mount** to support the optical tube assembly. In
 most cases, one will also need a **finderscope**. This is the minimum setup needed
 to make astronomical observations. Depending upon the telescope, one might also
-need a **Star Diagonal**.
+need a **Star Diagonal**. The telescope is pretty much useless without these
+"accessories".
+
+#### Eyepieces
+Primary (and associated) optics apart, the part of the telescope that makes the
+most difference to image quality is the **Eyepiece**. Some terms that we need to
+be familiar with in connection with eyepieces are their **Focal Length**,
+**Apparent Field Of View (AFOV)**, **Eye Relief** and **Exit Pupil**.
+
+XXX more content coming soon XXX
+
+The barrel size of an eyepiece is typically 1.25" or 2". Older telescopes used
+to accept 0.965" eyepieces; these are not as common. That said, as recently as a
+few years ago, some small refractors - notably the Celestron Powerseeker 50mm -
+still came with 0.965" eyepieces.
+
+[Steve Coe's article][11] has more information on eyepieces.
+
 
 #### Telescope Mounts
 The telescope mount needs to support the telescope, and also needs to be able to
@@ -226,25 +248,6 @@ encoders, and are pretty accurate. They come at a price too.
 Equatorial Platforms were invented as a means of providing [Dobs with Equatorial
 Tracking][10]. The page linked to has further details.
 
-#### Eyepieces
-Primary (and associated) optics apart, the part of the telescope that makes the
-most difference to image quality is the **Eyepiece**. An eyepiece is specified
-by its **type**, **focal length**, **field of view**, and **barrel size**.
-
-The focal length of the eyepiece determines the magnification that it delivers.
-A wide field of view is also nice to have.
-
-The most common (and economical) eyepiece type is the **Ploessl** eyepiece.
-
-TBD: more meat in this section. Orthoscopics, Kellners, etc.?
-
-The barrel size of an eyepiece is typically 1.25" or 2". Older telescopes used
-to accept 0.965" eyepieces; these are not as common. That said, as recently as a
-few years ago, some small refractors - notably the Celestron Powerseeker 50mm -
-still came with 0.965" eyepieces.
-
-[This page][11] has more information on eyepieces.
-
 
 #### Focusers
 The precise distance from the primary optics at which the eyepiece attains focus
@@ -298,7 +301,7 @@ aligned with it so that both share the same view. The idea is to see through the
 finder, and use this view to aim the telescope.
 
 Most finders have a fixed magnification. A few allow for the use of eyepieces
-and have a small (usually helical) focuser. They are fairly uncommon, however.
+and have a small (usually helical) focuser.
 
 + **Achromatic Finders**
 
@@ -341,15 +344,15 @@ and have a small (usually helical) focuser. They are fairly uncommon, however.
   Red-dot finders superimpose a red dot on the unmagnified field.
 
 Magnifying finders and unity finders each have their own uses; some observers
-seem to want the best of both worlds, and use a combination of both.
+use both.
 
 ### Optional Accessories
 + **Barlow Lenses**
 
-  A Barlow Lens multiplies the magnification of an eyepiece. It is
-  inserted between the eyepiece and the focuser, and has a receptacle for
-  the eyepiece. Barlows typically provide 2x or 3x times the eyepiece's
-  magnification.
+  A Barlow Lens multiplies the magnification of an eyepiece. It is inserted
+  between the eyepiece and the focuser, and has a receptacle for the eyepiece.
+  Barlows typically provide 2x or 3x times the eyepiece's magnification. This
+  doesn't come for free, there is usually some loss in image brightness.
 
 + **Dew Shields & Dew Heaters**
 
@@ -365,17 +368,26 @@ seem to want the best of both worlds, and use a combination of both.
 
 + **Polar Alignment Scopes**
 
-  A Polar Alignment Scope comes with images of a few constellations
-  (typically Cassiopeia and Ursa Major in the Northern Hemisphere), and a small
-  circle for the Pole Star etched on a reticle. (The images are superimposed
-  on the objective). The idea is to insert the Polar Alignment Scope in the mount,
-  and move the mount head in the RA axis until the constellations match the etchings
-  on the reticle, and Polaris is centred in the scope.
+  A Polar Alignment Scope is an aid for the polar alignment of equatorial
+  mounts. It is essentially a small refractor that comes either with
+  cross-hairs, or a small circle, within which one should centre Polaris
+  (or Sigma Octantis, if you're in the Southern Hemisphere) by adjusting
+  the mount.
+ 
+  Some polar scopes also superimpose images of well-known constellations like
+  Cassiopeia and Ursa Major to make it easier to locate Polaris in them.
 
-+ Collimation Tools
++ **Collimation Tools**
 
-+ Cleaning Tools
+  Collimation is the process of aligning the optics of the telescope.
+  Collimation tools in increasing order of complexity and expense are
+  *Collimation Caps*, *Cheshire Collimators*, *Laser Collimators*, and
+  *Barlowed Lasers*.
 
+  References [13][13] and [14][14] have more to say about collimation
+  tools.
+
+## Concluding Remarks
 
 ### References
 1.  [Philip Harrington, "Star Ware"][1]
@@ -388,9 +400,10 @@ seem to want the best of both worlds, and use a combination of both.
 8.  [Orion IntelliScope Dobsonians][8]
 9.  [Harshad RJ: SkEye - Advanced Planetarium for Android][9]
 10. [Sawdust Factory: Equatorial Platforms][10]
-11. [Roper & Waldee: Beginner's Basics (section on Eyepieces)][11]
+11. [Steve Coe: A Guide to Eyepieces][11]
 12. [BAS article on Dew Shields and Dew Heaters][12]
 13. [BAS Group conversation on Collimation][13]
+14. [Gary Seronik on Collimation Tools][14]
 
 [1]:    http://www.amazon.in/Star-Ware-Astronomers-Telescopes-Accessories/dp/0471750638 "Philip Harrington, Star Ware: The Amateur Astronomer's Guide to Choosing, Buying, and Using Telescopes and Accessories (4th Ed.)"
 [2]:    https://starizona.com/acb/ccd/equipbasicsref.aspx "Starizona page on refractors"
@@ -402,6 +415,7 @@ seem to want the best of both worlds, and use a combination of both.
 [8]:    http://www.telescope.com/Telescopes/Dobsonian-Telescopes/IntelliScope-Dobsonians/pc/1/c/12/27.uts "Orion IntelliScope Dobsonians"
 [9]:    http://lavadip.com/skeye/ "Harshad RJ, SkEye - Advanced Planetarium for Android"
 [10]:   http://sawdustfactory.nfshost.com/eq%20platform/ "Sawdust Factory - Equatorial Platforms"
-[11]:   http://freescruz.com/~4cygni/8-h-haggis/observing/beginners.htm#EYEPIECES "Roper & Waldee: Beginner's Basics (section on Eyepieces)" 
+[11]:   http://www.saguaroastro.org/content/EYEPIECE.htm "Steve Coe, A Guide to Eyepieces"
 [12]:   http://bas-org.github.io/article/2015/11/27/do-it-yourself-dew-heater/ "BAS Article on Dew Shields and Dew Heaters"
 [13]:   https://groups.google.com/forum/#!topic/b-a-s/p6lA91bE6I0 "BAS Google Group conversation on Collimation"
+[14]:   http://www.garyseronik.com/?q=node/165 "Gary Seronik, Collimation Tools"
